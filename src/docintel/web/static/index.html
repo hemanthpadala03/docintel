@@ -3,126 +3,220 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>docintel – read, check and query receipts and invoices</title>
+  <title>docintel – read receipts and invoices, check every field</title>
+  <meta name="description" content="Upload a receipt or invoice. docintel reads it, extracts the fields with an LLM, checks each value against the page, and answers questions across all your documents with SQL.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/static/styles.css">
 </head>
 <body>
-  <header class="top">
-    <div class="brand">
-      <span class="mark" aria-hidden="true"></span>
-      <div>
-        <strong>docintel</strong>
-        <span class="tag">Read receipts and invoices, check every field, ask questions across all of them</span>
-      </div>
-    </div>
-    <nav class="tabs" role="tablist">
-      <button role="tab" data-view="documents" aria-selected="true">Documents</button>
-      <button role="tab" data-view="ask" aria-selected="false">Ask</button>
-      <button role="tab" data-view="evaluation" aria-selected="false">Evaluation</button>
-    </nav>
-    <div class="actions">
-      <label class="btn primary" for="fileInput">Upload document</label>
+  <a class="skip" href="#documents">Skip to your documents</a>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="#top" aria-label="docintel home">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#1f4f8a"/>
+          <path d="M10 7.5h8.5L23 12v12.5H10z" fill="#fff"/>
+          <path d="M18.5 7.5V12H23" fill="none" stroke="#1f4f8a" stroke-width="1.4"/>
+          <rect x="12.5" y="15" width="8" height="1.6" rx=".8" fill="#9fb6d4"/>
+          <rect x="12.5" y="18.2" width="5.5" height="1.6" rx=".8" fill="#9fb6d4"/>
+          <rect x="12.5" y="21.4" width="8" height="1.8" rx=".9" fill="#e9a23b"/>
+        </svg>
+        <span><span class="brand-name">docintel</span><span class="brand-sub">Document extraction you can check</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Sections">
+        <a class="nav-link" href="#documents" data-nav="documents">Documents</a>
+        <a class="nav-link" href="#ask" data-nav="ask">Ask</a>
+        <a class="nav-link" href="#how" data-nav="how">How it works</a>
+        <a class="nav-link" href="#evaluation" data-nav="evaluation">Results</a>
+        <a class="nav-link" href="/docs" target="_blank" rel="noopener">API</a>
+        <label class="btn btn-primary" for="fileInput">Upload document</label>
+      </nav>
       <input id="fileInput" type="file" accept=".pdf,.png,.jpg,.jpeg,.tif,.tiff,.webp" hidden multiple>
     </div>
   </header>
 
-  <main>
-    <!-- Documents -->
-    <section id="view-documents" class="view">
-      <aside class="list">
-        <div class="list-head">
-          <h2>Documents</h2>
-          <div class="list-tools">
-            <a class="link" id="exportCsv" href="#">CSV</a>
-            <a class="link" id="exportJson" href="#">JSON</a>
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="kicker"><span class="kdot"></span>Open-source document agent: OCR, LLM and checks</span>
+          <h1 class="hero-title">Read every receipt.<br><span class="hero-title-2">Check every field.</span></h1>
+          <p class="hero-lede">Upload a PDF, scan or photo. docintel reads it, extracts the fields with an LLM, and then checks
+            each value against the page itself: is it printed there, do the amounts add up, is it the total and not the cash
+            handed over. Ask questions across all your documents, and totals are computed with SQL, not guessed.</p>
+          <div class="cta-row">
+            <label class="btn btn-primary btn-xl" for="fileInput">Upload a document</label>
+            <button class="btn btn-outline btn-xl" id="heroSamples" type="button">Try 3 sample documents</button>
+            <a class="btn btn-link" href="#evaluation">See the measured results</a>
           </div>
+          <p class="drop-hint">Or drop a file anywhere on the page. PDF, PNG, JPG, TIFF or WebP, up to 10 MB. Your documents
+            are private to this browser.</p>
         </div>
-        <ul id="docList"></ul>
-        <div id="emptyList" class="empty" hidden>
-          <p>No documents yet.</p>
-          <button class="btn" id="loadSamples">Load 3 sample documents</button>
-          <p class="hint">Or upload your own PDF, scan or photo (up to 10 MB).</p>
-        </div>
-        <div id="busy" class="busy" hidden><span class="spinner"></span><span id="busyText">Reading document…</span></div>
-      </aside>
 
-      <section class="viewer" aria-label="Document">
-        <div id="viewerEmpty" class="viewer-empty">
-          <h1>From a scan to checked, queryable data</h1>
-          <p>Upload a receipt or invoice. docintel reads it with OCR, extracts the fields with an LLM, and then checks
-            each value against the document itself: is it printed there, do the amounts add up, is it the total and
-            not the cash handed over. Anything it cannot confirm is marked for review.</p>
-          <ol class="flow">
-            <li><b>Read</b> PDF text layer or Tesseract OCR, with a box for every line</li>
-            <li><b>Extract</b> schema-checked JSON from an LLM, citing the lines it used</li>
-            <li><b>Check</b> grounding and arithmetic; one automatic repair round</li>
-            <li><b>Ask</b> SQL over the fields for totals and counts, search for the rest</li>
-          </ol>
-        </div>
-        <div id="viewerDoc" hidden>
-          <div class="viewer-head">
-            <h2 id="docTitle"></h2>
-            <span id="docMeta" class="muted"></span>
+        <figure class="preview" aria-label="Example: a receipt, its extracted fields and the line each one came from">
+          <div class="pv-paper" aria-hidden="true">
+            <p class="pv-line pv-strong">CAFÉ LINDENBLATT</p>
+            <p class="pv-line pv-faint">Pontstraße 41, Aachen</p>
+            <p class="pv-line pv-faint">05.11.2026&nbsp;&nbsp;09:42</p>
+            <p class="pv-line pv-row"><span>Cappuccino</span><span>3.90</span></p>
+            <p class="pv-line pv-row"><span>Croissant</span><span>2.60</span></p>
+            <p class="pv-line pv-row"><span>Quiche</span><span>7.80</span></p>
+            <p class="pv-line pv-row pv-hit"><span>TOTAL EUR</span><span>14.30</span></p>
+            <p class="pv-line pv-row pv-strike"><span>CASH</span><span>20.00</span></p>
           </div>
-          <div id="pages" class="pages"></div>
-        </div>
-      </section>
-
-      <aside class="fields" aria-label="Extracted fields">
-        <div id="fieldsEmpty" class="muted pad">Select a document to see its fields.</div>
-        <div id="fieldsDoc" hidden>
-          <div class="fields-head">
-            <h2>Extracted fields</h2>
-            <span id="reviewBadge" class="badge"></span>
+          <div class="pv-fields">
+            <p class="pv-cap">Extracted and checked</p>
+            <div class="pv-field"><span>Vendor</span><b>Café Lindenblatt</b><i class="pv-ok">verified</i></div>
+            <div class="pv-field"><span>Date</span><b>2026-11-05</b><i class="pv-ok">verified</i></div>
+            <div class="pv-field pv-focus"><span>Total</span><b>14.30 EUR</b><i class="pv-ok">verified</i></div>
+            <p class="pv-note">Items add up to 14.30. The 20.00 line is the cash handed over, so it is not the total.</p>
           </div>
-          <form id="fieldForm"></form>
-          <div id="items"></div>
-          <div id="issues"></div>
-          <div class="costs" id="costs"></div>
-          <div class="field-actions">
-            <button class="btn primary" id="saveFields" type="button" disabled>Save corrections</button>
-            <button class="btn ghost danger" id="deleteDoc" type="button">Delete</button>
-          </div>
-        </div>
-      </aside>
+        </figure>
+      </div>
     </section>
 
-    <!-- Ask -->
-    <section id="view-ask" class="view" hidden>
-      <div class="ask">
-        <h1>Ask across all your documents</h1>
-        <p class="muted">Totals, counts and comparisons are computed with SQL over the extracted fields; the agent
-          searches the raw text for everything else. Switch to one-shot RAG to compare.</p>
-        <form id="askForm" class="ask-form">
-          <input id="question" maxlength="500" placeholder="e.g. How much did I spend in November 2026?" autocomplete="off">
+    <section class="section" id="documents" aria-labelledby="documentsTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Workspace</p>
+            <h2 class="section-title" id="documentsTitle">Your documents</h2>
+            <p class="section-lede">Pick a document to see its fields. Hover a field to highlight the line it was read from,
+              correct anything that is wrong, and export everything as CSV or JSON.</p>
+          </div>
+          <div class="section-tools">
+            <a class="btn btn-outline" id="exportCsv" href="#">Export CSV</a>
+            <a class="btn btn-outline" id="exportJson" href="#">Export JSON</a>
+          </div>
+        </div>
+
+        <div class="workspace">
+          <aside class="list card" aria-label="Documents">
+            <ul id="docList"></ul>
+            <div id="emptyList" class="empty" hidden>
+              <p class="empty-title">No documents yet</p>
+              <p class="muted small">Upload your own, or load three samples: a PDF invoice and two photographed receipts.</p>
+              <button class="btn btn-primary" id="loadSamples" type="button">Load 3 sample documents</button>
+            </div>
+            <div id="busy" class="busy" hidden><span class="spinner"></span><span id="busyText">Reading document…</span></div>
+          </aside>
+
+          <section class="viewer card" aria-label="Document">
+            <div id="viewerEmpty" class="viewer-empty">
+              <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="8" width="36" height="48" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M21 20h22M21 27h16M21 34h22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="19" y="41" width="26" height="7" rx="2" fill="#fff1d6" stroke="#e9a23b" stroke-width="2"/></svg>
+              <p>Select a document to see the page here, with the lines each field was read from highlighted.</p>
+            </div>
+            <div id="viewerDoc" hidden>
+              <div class="viewer-head">
+                <h3 id="docTitle"></h3>
+                <span id="docMeta" class="muted small"></span>
+              </div>
+              <div id="pages" class="pages"></div>
+            </div>
+          </section>
+
+          <aside class="fields card" aria-label="Extracted fields">
+            <div id="fieldsEmpty" class="muted small pad">Fields appear here once you select a document.</div>
+            <div id="fieldsDoc" hidden>
+              <div class="fields-head">
+                <h3>Extracted fields</h3>
+                <span id="reviewBadge" class="badge"></span>
+              </div>
+              <form id="fieldForm"></form>
+              <div id="items"></div>
+              <div id="issues"></div>
+              <div class="costs" id="costs"></div>
+              <div class="field-actions">
+                <button class="btn btn-primary" id="saveFields" type="button" disabled>Save corrections</button>
+                <button class="btn btn-ghost danger" id="deleteDoc" type="button">Delete</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="ask" aria-labelledby="askTitle">
+      <div class="container">
+        <p class="eyebrow">Ask</p>
+        <h2 class="section-title" id="askTitle">Questions across every document</h2>
+        <p class="section-lede">Totals, counts and comparisons are computed with SQL over the extracted fields, so they are
+          exact rather than limited to a few retrieved pages. The agent searches the raw text for everything else and cites
+          the documents it used. Switch to one-shot RAG to compare the two.</p>
+        <form id="askForm" class="ask-form narrow-block">
+          <input id="question" maxlength="500" placeholder="How much did I spend in November 2026?" autocomplete="off" aria-label="Your question">
           <div class="seg" role="radiogroup" aria-label="Answering mode">
             <label><input type="radio" name="mode" value="agent" checked><span>SQL agent</span></label>
             <label><input type="radio" name="mode" value="rag"><span>One-shot RAG</span></label>
           </div>
-          <button class="btn primary" type="submit">Ask</button>
+          <button class="btn btn-primary btn-lg" type="submit">Ask</button>
         </form>
-        <div class="chips" id="examples">
+        <div class="chips narrow-block" id="examples">
           <button type="button">How much did I spend in total?</button>
           <button type="button">Which document has the highest total, and from whom?</button>
           <button type="button">How much VAT did I pay on the invoice from Nordlicht?</button>
           <button type="button">How many receipts are from Aachen?</button>
         </div>
-        <div id="answers"></div>
+        <div id="answers" class="narrow-block"></div>
       </div>
     </section>
 
-    <!-- Evaluation -->
-    <section id="view-evaluation" class="view" hidden>
-      <div class="eval">
-        <h1>How well does it work?</h1>
-        <p class="muted">Measured on real scanned receipts from the public SROIE dataset (ICDAR 2019), against their labelled fields.</p>
+    <section class="section" id="how" aria-labelledby="howTitle">
+      <div class="container">
+        <p class="eyebrow">Pipeline</p>
+        <h2 class="section-title" id="howTitle">How a field gets checked</h2>
+        <ol class="pillars">
+          <li>
+            <span class="pillar-n">01</span>
+            <h3>Read</h3>
+            <p>Digital PDFs use their text layer; scans and photos go through Tesseract OCR. Every line keeps its page and
+              box, so any value can be traced back to where it is printed.</p>
+          </li>
+          <li>
+            <span class="pillar-n">02</span>
+            <h3>Extract</h3>
+            <p>An LLM fills a fixed JSON schema (vendor, date, amounts, line items) and must cite the numbered lines it
+              used. Without an API key, a rule-based extractor takes over.</p>
+          </li>
+          <li>
+            <span class="pillar-n">03</span>
+            <h3>Check</h3>
+            <p>Each value is matched against the page and the arithmetic is checked: items against the subtotal, subtotal
+              plus tax against the total, cash and change against the total. Errors get one repair round.</p>
+          </li>
+          <li>
+            <span class="pillar-n">04</span>
+            <h3>Ask</h3>
+            <p>Fields land in DuckDB tables. A tool-calling agent writes read-only SQL for totals and counts and searches
+              the raw text for the rest, citing each document it used.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="evaluation" aria-labelledby="evalTitle">
+      <div class="container">
+        <p class="eyebrow">Evaluation</p>
+        <h2 class="section-title" id="evalTitle">Measured, not assumed</h2>
+        <p class="section-lede">Scored against the labelled fields of real scanned receipts from the public SROIE dataset
+          (ICDAR 2019), with a rule-based baseline on the same text.</p>
         <div id="evalBody" class="eval-body"><p class="muted">Loading…</p></div>
       </div>
     </section>
   </main>
 
+  <footer class="site-footer">
+    <div class="container">
+      <span class="footer-rule"></span>
+      <p>docintel by Hemanth Padala. Tesseract, an OpenAI-compatible LLM, FastAPI and DuckDB, packaged in one Docker image.</p>
+      <p class="footer-links"><a href="https://github.com/hemanthpadala03/docintel">Source on GitHub</a><a href="/docs">REST API</a><a href="https://asrserve-407294227048.europe-west1.run.app">asrserve, my meeting-intelligence project</a></p>
+    </div>
+  </footer>
+
+  <div id="dropzone" class="dropzone" hidden><div>Drop to read this document</div></div>
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
   <script src="/static/app.js"></script>
 </body>

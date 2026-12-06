@@ -38,14 +38,21 @@
 
   const money = (v, cur) => (v == null ? "–" : `${Number(v).toFixed(2)}${cur ? " " + cur : ""}`);
 
-  // ---------- tabs ----------
-  function show(view) {
-    document.querySelectorAll(".tabs button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.view === view)));
-    document.querySelectorAll(".view").forEach((v) => { v.hidden = v.id !== `view-${view}`; });
-    if (view === "evaluation") loadEvaluation();
-    history.replaceState(null, "", `#${view}`);
+  // ---------- sections ----------
+  function show(section) {
+    const el = $(section);
+    if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
   }
-  document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => show(b.dataset.view)));
+  // highlight the nav link of the section in view
+  const navLinks = [...document.querySelectorAll("[data-nav]")];
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) navLinks.forEach((a) => a.toggleAttribute("aria-current", a.dataset.nav === e.target.id));
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    navLinks.forEach((a) => { const sec = $(a.dataset.nav); if (sec) io.observe(sec); });
+  }
 
   // ---------- documents ----------
   let docs = [];
@@ -73,6 +80,7 @@
   function busy(on, text) { $("busy").hidden = !on; if (text) $("busyText").textContent = text; }
 
   async function upload(files) {
+    show("documents");
     for (const file of files) {
       busy(true, `Reading ${file.name}…`);
       try {
@@ -84,18 +92,28 @@
     busy(false);
   }
   $("fileInput").addEventListener("change", (e) => { upload([...e.target.files]); e.target.value = ""; });
-  $("loadSamples").addEventListener("click", async () => {
+  async function loadSamples() {
+    show("documents");
     busy(true, "Reading 3 sample documents…");
     try { const out = await api("/api/samples", { method: "POST" }); await refresh(out[0] && out[0].id); }
     catch (e) { toast(e.message); }
     busy(false);
-  });
+  }
+  $("loadSamples").addEventListener("click", loadSamples);
+  $("heroSamples").addEventListener("click", loadSamples);
+  // drag and drop anywhere on the page
+  let dragDepth = 0;
+  const hasFiles = (e) => [...(e.dataTransfer?.types || [])].includes("Files");
+  document.addEventListener("dragenter", (e) => { if (hasFiles(e)) { dragDepth++; $("dropzone").hidden = false; } });
+  document.addEventListener("dragleave", () => { dragDepth = Math.max(0, dragDepth - 1); if (!dragDepth) $("dropzone").hidden = true; });
   document.addEventListener("dragover", (e) => e.preventDefault());
-  document.addEventListener("drop", (e) => { e.preventDefault(); if (e.dataTransfer.files.length) { show("documents"); upload([...e.dataTransfer.files]); } });
+  document.addEventListener("drop", (e) => {
+    e.preventDefault(); dragDepth = 0; $("dropzone").hidden = true;
+    if (e.dataTransfer.files.length) upload([...e.dataTransfer.files]);
+  });
 
   async function open(id) {
     try { current = await api(`/api/documents/${id}`); } catch (e) { toast(e.message); return; }
-    show("documents");
     document.querySelectorAll("#docList li").forEach((li) => li.toggleAttribute("aria-current", li.dataset.id === id));
     renderViewer(); renderFields();
   }
@@ -200,7 +218,7 @@
       <div class="meta"><span>${mode === "rag" ? "One-shot RAG" : "SQL agent"}</span><span>${u.llm_calls} LLM call${u.llm_calls === 1 ? "" : "s"}</span>
         <span>${(u.input_tokens || 0) + (u.output_tokens || 0)} tokens</span><span>${r.seconds} s</span></div>
       ${trace ? `<details class="trace"><summary>Show the agent's tool calls</summary><pre>${esc(trace)}</pre></details>` : ""}`;
-    el.querySelectorAll(".cite").forEach((c) => c.addEventListener("click", () => open(c.dataset.doc)));
+    el.querySelectorAll(".cite").forEach((c) => c.addEventListener("click", async () => { await open(c.dataset.doc); show("documents"); }));
     $("answers").prepend(el);
   }
   $("askForm").addEventListener("submit", async (e) => {
@@ -232,7 +250,7 @@
         <p class="muted">${esc(String(Object.values(ex)[0].docs))} receipts, the same ones for every method. The LLM beats the rule baseline clearly; the validation step did not change accuracy measurably and flagged few errors, because most errors come from OCR misreads that are still "printed" in the misread text. The biggest lever is OCR quality: the same rules score far higher on the dataset's clean transcription.</p>`;
     }
     if (qa.rag && qa.agent) {
-      html += `<h2>Questions across 100 receipts</h2><img src="/static/eval/qa_rag_vs_agent.png" alt="Bar chart comparing RAG and the SQL agent">
+      html += `<h2>Questions across the receipts</h2><img src="/static/eval/qa_rag_vs_agent.png" alt="Bar chart comparing RAG and the SQL agent">
         <table class="eval-table"><thead><tr><th>Mode</th><th>Lookups</th><th>Across many documents</th><th>Tokens/question</th><th>s/question</th></tr></thead><tbody>
         ${["rag", "agent"].map((m) => { const r = qa[m]; return `<tr><td>${m === "rag" ? "One-shot RAG" : "SQL agent"}</td><td>${r.lookup.correct}/${r.lookup.n}</td><td>${r.aggregate.correct}/${r.aggregate.n}</td><td>${Math.round(r.tokens_per_q)}</td><td>${r.seconds_per_q.toFixed(1)}</td></tr>`; }).join("")}
         </tbody></table>`;
@@ -243,6 +261,5 @@
 
   // ---------- start ----------
   refresh().catch((e) => toast(e.message));
-  const start = location.hash.replace("#", "");
-  if (["ask", "evaluation"].includes(start)) show(start);
+  loadEvaluation();
 })();
