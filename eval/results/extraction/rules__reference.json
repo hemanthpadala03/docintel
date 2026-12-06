@@ -1,0 +1,7123 @@
+{
+ "023": {
+  "fields": {
+   "vendor_name": "TEO HENG STATIONERY & BOOKS",
+   "vendor_address": "(001451637-M) NO. 53, JALAN BESAR, 45600 BATANG BERJUNTAI SELANGOR DARUL EHSAN",
+   "document_number": "CS1801/26821",
+   "date": "2018-01-17",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 26.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3
+    ],
+    "date": [
+     10
+    ],
+    "document_number": [
+     9
+    ],
+    "total": [
+     20
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.004,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.894
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "038": {
+  "fields": {
+   "vendor_name": "YHM AEON TEBRAU CITY",
+   "vendor_address": "S117, SECOND FLOOR, AEON TEBRAU CITY, 1, JALAN DESA TEBRAU, TAMAN DESA TEBRAU, 81100 JOHOR BAHRU, JOHOR.",
+   "document_number": "003-1220815",
+   "date": "2018-03-11",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 13.1,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "date": [
+     10
+    ],
+    "document_number": [
+     11
+    ],
+    "total": [
+     41
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.004,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "040": {
+  "fields": {
+   "vendor_name": "BISTRO & CAFE",
+   "vendor_address": "109, SS21/1A, DAMANSARA UTAMA",
+   "document_number": null,
+   "date": "2018-03-12",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 343.95,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     2,
+     3
+    ],
+    "date": [
+     9
+    ],
+    "total": [
+     30
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.0,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.308
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "047": {
+  "fields": {
+   "vendor_name": "RESTAURANT SIN DU",
+   "vendor_address": "K3-113,JL IBRAHIM SULTAN 80300 JOHOR BAHRU JOHOR",
+   "document_number": null,
+   "date": "2018-03-09",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 170.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3
+    ],
+    "date": [
+     6
+    ],
+    "total": [
+     17
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.0,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.99
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "049": {
+  "fields": {
+   "vendor_name": "PERNIAGAAN ZHENG HUI",
+   "vendor_address": "JM0325965-V NO.59 JALAN PERMAS 9/5 BANDAR BARU PERMAS JAYA 81760 JOHOR BAHRU",
+   "document_number": null,
+   "date": "2018-03-15",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 8.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "date": [
+     13
+    ],
+    "total": [
+     40
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.0,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.9
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "050": {
+  "fields": {
+   "vendor_name": "TIME LESS KITCHENETTE SDN BHD",
+   "vendor_address": "COMPANY NO : 1174703-K",
+   "document_number": "000039121",
+   "date": "2018-03-23",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 593.1,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     2
+    ],
+    "vendor_address": [
+     3
+    ],
+    "date": [
+     9
+    ],
+    "document_number": [
+     8
+    ],
+    "total": [
+     48
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.004,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.982
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.144
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "059": {
+  "fields": {
+   "vendor_name": "TRIPLE SIX POINT ENTERPRISE 666",
+   "vendor_address": "NO 14& 16 JALAN PERMAS 4/3 BANDAR BARU PERMAS JAY",
+   "document_number": "REC-0015016",
+   "date": "2018-03-25",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 7.6,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1
+    ],
+    "date": [
+     4
+    ],
+    "document_number": [
+     3
+    ],
+    "total": [
+     16
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.002,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.99
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "060": {
+  "fields": {
+   "vendor_name": "BENS INDEPENDENT GROCER SDN. BHD",
+   "vendor_address": "(913144-A) LOT 6, JALAN BATAI, PLAZA BATAI, DAMANSARA HEIGHTS 50490, KUALA LUMPUR T: 03-2093 7358 | F: 03-2093 7359",
+   "document_number": "BAT02201803120255",
+   "date": "2018-03-12",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 77.2,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     2
+    ],
+    "vendor_address": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "date": [
+     10
+    ],
+    "document_number": [
+     51
+    ],
+    "total": [
+     23
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.005,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.757
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "061": {
+  "fields": {
+   "vendor_name": "SDN BHD",
+   "vendor_address": "NANDO'S 1 MONT KIARA UNIT G-13, GROUND FLOOR, NO.1 JLN KIARA, MONT KIARA 50480 KUALA LUMPUR",
+   "document_number": null,
+   "date": "2018-03-28",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 129.3,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     3
+    ],
+    "vendor_address": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "date": [
+     15
+    ],
+    "total": [
+     44
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.326
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.87
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "062": {
+  "fields": {
+   "vendor_name": "99 SPEED MART S/B (519537-X)",
+   "vendor_address": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1245-DESA SRI HARTAMAS",
+   "document_number": "18341/103/T0138",
+   "date": "2018-03-19",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 11.4,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "date": [
+     9
+    ],
+    "document_number": [
+     6
+    ],
+    "total": [
+     11
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.003,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.756
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "063": {
+  "fields": {
+   "vendor_name": "PETRODELI ENTERPRISE",
+   "vendor_address": "COMPANY NO: SA0127959-D SITE: 2395 LOT 485,TMN LEMBAH KERAMAT JLN ULU KELANG . 54200 KUALA LUMPUR",
+   "document_number": "60000152273",
+   "date": "2018-02-26",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 85.54,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "date": [
+     39
+    ],
+    "document_number": [
+     8
+    ],
+    "total": [
+     12
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.004,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.755
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "064": {
+  "fields": {
+   "vendor_name": "SUN WONG KUT SDN BHD",
+   "vendor_address": "COMPANY NO: 20965-W",
+   "document_number": "60000483942",
+   "date": "2018-02-21",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 88.17,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1
+    ],
+    "date": [
+     38
+    ],
+    "document_number": [
+     7
+    ],
+    "total": [
+     12
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.004,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.07
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "066": {
+  "fields": {
+   "vendor_name": "SDN BHD",
+   "vendor_address": "BR NO. :(124525-H) NO 19-G& 19-1& 19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI",
+   "document_number": null,
+   "date": "2018-03-14",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 8.2,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "date": [
+     7
+    ],
+    "total": [
+     46
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.378
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.871
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "070": {
+  "fields": {
+   "vendor_name": "99 SPEED MART S/B (519537-X)",
+   "vendor_address": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1317 TRILLIUM S6 BESI",
+   "document_number": "18299/102/T0230",
+   "date": "2018-02-05",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 141.5,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "date": [
+     7
+    ],
+    "document_number": [
+     6
+    ],
+    "total": [
+     17
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.003,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.756
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "071": {
+  "fields": {
+   "vendor_name": "AEON CO. (M) BHD (126926-H)",
+   "vendor_address": "3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",
+   "document_number": "2018021951320026157",
+   "date": "2018-02-19",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 17.7,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3
+    ],
+    "date": [
+     38
+    ],
+    "document_number": [
+     27
+    ],
+    "total": [
+     17
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.744
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "074": {
+  "fields": {
+   "vendor_name": "GL HANDICRAFT & TAIL ORING",
+   "vendor_address": "19, JALAN KANCIL, OFF JALANPUDU, 55100 KUALA LUMPUR MALAYSIA",
+   "document_number": null,
+   "date": "2018-03-20",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 102.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "date": [
+     11
+    ],
+    "total": [
+     21
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.0,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.992
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "079": {
+  "fields": {
+   "vendor_name": "MR.D.I.Y(M)SDN BHD",
+   "vendor_address": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+   "document_number": null,
+   "date": "2006-04-03",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 15.9,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "date": [
+     10
+    ],
+    "total": [
+     49
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "083": {
+  "fields": {
+   "vendor_name": "VIVOPAC MARKETING SDN BHD (1070687-M)",
+   "vendor_address": "14 JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+   "document_number": "MUST",
+   "date": "2017-05-30",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 18.8,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1
+    ],
+    "date": [
+     10
+    ],
+    "document_number": [
+     19
+    ],
+    "total": [
+     57
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.005,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.806
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "088": {
+  "fields": {
+   "vendor_name": "IKANO HANDEL SDN BHD",
+   "vendor_address": "(1074617K) IKEA CHERAS NO 2A JALAN COCHRANE TAMAN MALURI 55100 KUALA LUMPUR",
+   "document_number": null,
+   "date": "2017-08-09",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 99.8,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "date": [
+     9
+    ],
+    "total": [
+     22
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.0,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.819
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "092": {
+  "fields": {
+   "vendor_name": "ADVANCO COMPANY",
+   "vendor_address": "NO 1&3, JALAN ANGSA DELIMA 12, WANGSA LINK, WANGSA MAJU, 53300 KUALA LUMPUR",
+   "document_number": null,
+   "date": "2018-03-23",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 84.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "date": [
+     9
+    ],
+    "total": [
+     32
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.993
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "095": {
+  "fields": {
+   "vendor_name": "POPULAR BOOK",
+   "vendor_address": "CP. (M) SDN BHD (COMPANY NO. 113825-W)",
+   "document_number": null,
+   "date": "2018-01-07",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 31.47,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2
+    ],
+    "date": [
+     8
+    ],
+    "total": [
+     20
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.6
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.114
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "096": {
+  "fields": {
+   "vendor_name": "POPULAR BOOK",
+   "vendor_address": "CO. (M) SDN BHD (CO. NO. 113825-W)",
+   "document_number": null,
+   "date": "2018-03-29",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 9.65,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2
+    ],
+    "date": [
+     8
+    ],
+    "total": [
+     21
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.0,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.6
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.144
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "099": {
+  "fields": {
+   "vendor_name": "SYARIKAT PERNIAGAAN GIN KEE",
+   "vendor_address": "(81109-A) NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",
+   "document_number": null,
+   "date": "2017-12-04",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 47.7,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "date": [
+     11
+    ],
+    "total": [
+     25
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.897
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "105": {
+  "fields": {
+   "vendor_name": "SWEET FOREST CAFE",
+   "vendor_address": "NO 21, JLN BUNGA KANTAN TAMAN P.RAMLEE SETAPAK 53000 KUALA LUMPUR.",
+   "document_number": "593101",
+   "date": "2018-02-14",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 30.3,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3
+    ],
+    "date": [
+     10
+    ],
+    "document_number": [
+     7
+    ],
+    "total": [
+     43
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.004,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.992
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "120": {
+  "fields": {
+   "vendor_name": "SYARIKAT PERNIAGAAN GIN KEE",
+   "vendor_address": "(81109-A) NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR",
+   "document_number": null,
+   "date": "2018-01-13",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 6.36,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "date": [
+     11
+    ],
+    "total": [
+     23
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.914
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "126": {
+  "fields": {
+   "vendor_name": "SYARIKAT PERNIAGAAN GIN KEE",
+   "vendor_address": "(81109-A) NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",
+   "document_number": null,
+   "date": "2018-02-03",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 60.95,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "date": [
+     9
+    ],
+    "total": [
+     41
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.914
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "136": {
+  "fields": {
+   "vendor_name": "RESTORAN WAN SHENG",
+   "vendor_address": "NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR",
+   "document_number": "1053110",
+   "date": "2018-03-19",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 6.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "date": [
+     9
+    ],
+    "document_number": [
+     7
+    ],
+    "total": [
+     31
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.003,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "147": {
+  "fields": {
+   "vendor_name": "MIZU MENTAI SDN. BHD. (1248446-V)",
+   "vendor_address": "NO: 1-1&2 GROUND FLOOR, JLN TEMENGGUNG 13/9, 43200 CHERAS SELANGOR.",
+   "document_number": "V042-",
+   "date": "2018-03-31",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 65.55,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "date": [
+     12
+    ],
+    "document_number": [
+     58
+    ],
+    "total": [
+     60
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.007,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.755
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "154": {
+  "fields": {
+   "vendor_name": "KHE ELECTRICAL TRADING",
+   "vendor_address": "(001465242-V) 33-G JALAN MAJO 3/1 TAMAN LEMBAH MAJU CHERAS, 56100 KL",
+   "document_number": null,
+   "date": "2018-03-22",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 101.75,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "date": [
+     14
+    ],
+    "total": [
+     48
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.869
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "155": {
+  "fields": {
+   "vendor_name": "GERPANG ALAF RESTAURANTS SDN BHD",
+   "vendor_address": "(65351-M) FORMERLY KNOWN AS SOLDEN ARCHES RESTAURENTS SNN BHD LICENSEE OF MCDONALD'S LEVEL 6, BANGUNAN TH, DAMANSARA UPTOWN3 NO.3, JALAN SS21/39,  47400 PETALING JAYA SELANGOR",
+   "document_number": "001881904569068",
+   "date": "2018-03-02",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 28.5,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "date": [
+     15
+    ],
+    "document_number": [
+     13
+    ],
+    "total": [
+     27
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.969
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.677
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "168": {
+  "fields": {
+   "vendor_name": "KING'S CONFECTIONERY S/B 273500-U (KSB)",
+   "vendor_address": "NO.41, JALAN SERI BINTANG 2 TAMAN SRI BINTANG, 52100 KUALA LUMPUR.",
+   "document_number": "KSB80051978",
+   "date": "2018-03-11",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 1.42,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3
+    ],
+    "date": [
+     8
+    ],
+    "document_number": [
+     7
+    ],
+    "total": [
+     59
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.006,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.762
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "172": {
+  "fields": {
+   "vendor_name": "MR. D. I. Y. (KUCHAI) SDN BHD",
+   "vendor_address": "LOT 1851-A & 1851-B, JALAN KPB 6 , KAWASAN PERINDUSTRIAN BALAKONG , 43300 SERI KEMBANGAN , SELANGOR",
+   "document_number": null,
+   "date": "2021-03-11",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 53.3,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "date": [
+     22
+    ],
+    "total": [
+     59
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.985
+   },
+   "date": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "184": {
+  "fields": {
+   "vendor_name": "SLF CASH & CARRY",
+   "vendor_address": "NO.15,JLN TSJ2,TMN SUBANG JASA, OFF JLN BT 3 SUBANG, 40000 SHAH ALAM, SEL.",
+   "document_number": "CS00241867",
+   "date": "2018-02-02",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 48.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3
+    ],
+    "date": [
+     7
+    ],
+    "document_number": [
+     7
+    ],
+    "total": [
+     31
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.004,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.993
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "185": {
+  "fields": {
+   "vendor_name": "SUPER SEVEN CASH & CARRY SDN BHD",
+   "vendor_address": "(590150-A) FASARAYA BORONG SUPER SEVEN. NO. 1 JALAN EURO 1 OFF JALAN BATU TIGA SUNGAI BULOH SEKSYEN U3 SHAH ALAM, 40150 HTTP://WWW.SUPER7.COM.MY",
+   "document_number": "195147",
+   "date": "2018-02-12",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 367.1,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "date": [
+     16
+    ],
+    "document_number": [
+     35
+    ],
+    "total": [
+     46
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.006,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.709
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "192": {
+  "fields": {
+   "vendor_name": "MR. D.I.Y. (M) SDN BHD",
+   "vendor_address": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG , 43300 SERI KEMBANGAN , SELANGOR",
+   "document_number": null,
+   "date": "2018-03-28",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 50.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "date": [
+     39
+    ],
+    "total": [
+     29
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.99
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "210": {
+  "fields": {
+   "vendor_name": "KAISON FURNISHING SDN BHD",
+   "vendor_address": "L4-17 (B), LEVEL 4, UP2-01, MELAWATI MALL, 355, JALAN BANDAR MELAWATI, PUSAT BANDAR MELAWATI, 53100 KUALA LUMPUR.",
+   "document_number": null,
+   "date": "2018-01-29",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 7838.8,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "date": [
+     16
+    ],
+    "total": [
+     36
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "219": {
+  "fields": {
+   "vendor_name": "PRINT EXPERT SDN BHD",
+   "vendor_address": "989625-A NO 18, 20, 22, JALAN BUNGA TANJONG 2/16, 40000 SHAH ALAM, SELANGOR",
+   "document_number": null,
+   "date": "2018-01-12",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 647.3,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3
+    ],
+    "date": [
+     10
+    ],
+    "total": [
+     49
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.936
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "226": {
+  "fields": {
+   "vendor_name": "TONYMOLY VIVA CITY",
+   "vendor_address": "(TONYMOLY SHOP (95874)) UNIT L1-044B, VIVACITY MEGAMALL, JALAN WAN ALWI, 93350 KUCHING, SARAWAK.",
+   "document_number": null,
+   "date": "2018-03-29",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 100.62,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "date": [
+     12
+    ],
+    "total": [
+     41
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.855
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "228": {
+  "fields": {
+   "vendor_name": "TONYMOLY VIVA CITY",
+   "vendor_address": "(TONYMOLY SHOP (95874)) UNIT L1-044B, VIVACITY MEGAMALL, JALAN WAN ALWI, 93350 KUCHING, SARAWAK.",
+   "document_number": null,
+   "date": "2018-03-29",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 48.95,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "date": [
+     12
+    ],
+    "total": [
+     39
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.855
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "246": {
+  "fields": {
+   "vendor_name": "KING'S CONFECTIONERY S/B 273500-U (GKJ)",
+   "vendor_address": "LOT NO. G23, GIANT KELANA JAYA LOT PT244, JLN PERBANDARAN SS6/4 PUSAT BANDAR KELANA JAYA, PETALING",
+   "document_number": "GKJ30785499",
+   "date": "2017-02-02",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 0.42,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3
+    ],
+    "date": [
+     7
+    ],
+    "document_number": [
+     8
+    ],
+    "total": [
+     33
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.004,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.762
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "249": {
+  "fields": {
+   "vendor_name": "GL HANDICRAFT & TAII ORING",
+   "vendor_address": "19, JALAN KANCIL, OFF JALAN PUDU, 55100 KUALA LUMPUR MALAYSIA",
+   "document_number": null,
+   "date": "2018-03-27",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 130.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "date": [
+     11
+    ],
+    "total": [
+     20
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.0,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "254": {
+  "fields": {
+   "vendor_name": "BEMED (SP) SDN. BHD.",
+   "vendor_address": "NO.49, JALAN DINAR G U3/G, SUBANG PERDANA, 40150 SHAH ALAM, SELANGOR D.E.",
+   "document_number": null,
+   "date": "2017-04-15",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 635.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "date": [
+     9
+    ],
+    "total": [
+     33
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "276": {
+  "fields": {
+   "vendor_name": "99 SPEED MART S/B (519537-X)",
+   "vendor_address": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1422-TMN DESA JAYA",
+   "document_number": "18028/103/T0369",
+   "date": "2017-05-10",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 72.74,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "date": [
+     10
+    ],
+    "document_number": [
+     7
+    ],
+    "total": [
+     35
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.007,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.756
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "291": {
+  "fields": {
+   "vendor_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "vendor_address": "18 APR 2018 18:34 (867388-U) 12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR TAXINVOICE",
+   "document_number": "OR18041802170465",
+   "date": "2018-04-18",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 7.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "date": [
+     1
+    ],
+    "document_number": [
+     6
+    ],
+    "total": [
+     28
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.007,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.785
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "294": {
+  "fields": {
+   "vendor_name": "PASAR MINI JIN SENG",
+   "vendor_address": "379, JALAN PERMAS SATU, BANDAR BARU PERMAS JAYA 81750 PLENTONG, JOHOR.",
+   "document_number": null,
+   "date": "2018-04-15",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 100.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3
+    ],
+    "date": [
+     8
+    ],
+    "total": [
+     50
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "296": {
+  "fields": {
+   "vendor_name": "TAX INVOICE",
+   "vendor_address": "DOMINO'S PIZZA",
+   "document_number": null,
+   "date": "2018-04-17",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 3.9,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1
+    ],
+    "date": [
+     14
+    ],
+    "total": [
+     43
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.32
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.118
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "306": {
+  "fields": {
+   "vendor_name": "THE TOAST F&B SDN BHD (965752-T)",
+   "vendor_address": "LOT 2110&2111 JALAN PERMAS UTARA BANDAR BARU PERMAS 81750 JOHOR BAHRU JOHOR",
+   "document_number": null,
+   "date": "2018-04-08",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 50.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3
+    ],
+    "date": [
+     7
+    ],
+    "total": [
+     54
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.792
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "307": {
+  "fields": {
+   "vendor_name": "AEON CO. (M) BHD (126926-H)",
+   "vendor_address": "3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",
+   "document_number": "2018042010090010411",
+   "date": "2018-04-20",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 46.55,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3
+    ],
+    "date": [
+     38
+    ],
+    "document_number": [
+     27
+    ],
+    "total": [
+     21
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.744
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "315": {
+  "fields": {
+   "vendor_name": "BERRY'S CAKE HOUSE",
+   "vendor_address": "NO.1, JLN PUTERI 1/6, BANDAR PUTERI, 47100 PUCHONG, SELANGOR",
+   "document_number": "14551",
+   "date": "2018-04-18",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 11.25,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "date": [
+     9
+    ],
+    "document_number": [
+     20
+    ],
+    "total": [
+     31
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.004,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "317": {
+  "fields": {
+   "vendor_name": "ST TIONERY SDN. BHD",
+   "vendor_address": "42-46, JLN SULTAN AZLAN SHAH 51200 KUALA LUMPUR",
+   "document_number": null,
+   "date": "2018-04-16",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 5.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     2
+    ],
+    "vendor_address": [
+     5,
+     6
+    ],
+    "date": [
+     10
+    ],
+    "total": [
+     17
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.0,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.704
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "321": {
+  "fields": {
+   "vendor_name": "HAXINCONE RESOURCES SDN BHD (383322-D)",
+   "vendor_address": "16A, JALAN ASTAKA U8/83, BUKIT JELUTONG 40150 SHAH ALAN, SELANGOR D.E.",
+   "document_number": null,
+   "date": "2018-04-20",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 3.7,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     2
+    ],
+    "vendor_address": [
+     3,
+     4
+    ],
+    "date": [
+     8
+    ],
+    "total": [
+     15
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.0,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.831
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "331": {
+  "fields": {
+   "vendor_name": "GARDENIA BAKERIES (KL) SDN BHD (139386 X)",
+   "vendor_address": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+   "document_number": "7727F713",
+   "date": "2017-07-27",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 94.19,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2
+    ],
+    "date": [
+     9
+    ],
+    "document_number": [
+     7
+    ],
+    "total": [
+     78
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.006,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.845
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "348": {
+  "fields": {
+   "vendor_name": "GARDENIA BAKERIES (KL) SDN BHD (139386 X)",
+   "vendor_address": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+   "document_number": "7928F713",
+   "date": "2017-09-28",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 48.04,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2
+    ],
+    "date": [
+     9
+    ],
+    "document_number": [
+     7
+    ],
+    "total": [
+     63
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.005,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.845
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "350": {
+  "fields": {
+   "vendor_name": "PINGHWAI TRADING SDN BHD",
+   "vendor_address": "NO.2, JALAN METRO PERDANA TIMUR 11, KEPONG ENTERPRENUERS PARK, OFF JALAN KEPONG, 52100 KUALA LUMPUR.",
+   "document_number": null,
+   "date": "2017-09-23",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 1007.5,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "date": [
+     12
+    ],
+    "total": [
+     30
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "351": {
+  "fields": {
+   "vendor_name": "PINGHWAI TRADING SDN BHD",
+   "vendor_address": "NO.2, JALAN METRO PERDANA TIMUR 11, KEPONG ENTERPRENUERS PARK, OFF JALAN KEPONG, 52100 KUALA LUMPUR.",
+   "document_number": null,
+   "date": "2017-09-30",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 616.6,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "date": [
+     12
+    ],
+    "total": [
+     45
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "355": {
+  "fields": {
+   "vendor_name": "GARDENIA BAKERIES (KL) SDN BHD (139386 X)",
+   "vendor_address": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+   "document_number": "7916F710",
+   "date": "2017-09-16",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 11.1,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2
+    ],
+    "date": [
+     9
+    ],
+    "document_number": [
+     7
+    ],
+    "total": [
+     46
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.006,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.845
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "358": {
+  "fields": {
+   "vendor_name": "GARDENIA BAKERIES (KL) SDN BHD (139386 X)",
+   "vendor_address": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+   "document_number": "7030F715",
+   "date": "2017-10-30",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 62.6,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2
+    ],
+    "date": [
+     9
+    ],
+    "document_number": [
+     7
+    ],
+    "total": [
+     78
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.007,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.845
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "363": {
+  "fields": {
+   "vendor_name": "GARDENIA BAKERIES (KL) SDN BHD (139386 X)",
+   "vendor_address": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+   "document_number": "7029F711",
+   "date": "2017-10-29",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 58.86,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2
+    ],
+    "date": [
+     9
+    ],
+    "document_number": [
+     7
+    ],
+    "total": [
+     63
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.006,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.845
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "370": {
+  "fields": {
+   "vendor_name": "GARDENIA BAKERIES (KL) SDN BHD (139386 X)",
+   "vendor_address": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+   "document_number": "7012F715",
+   "date": "2017-10-12",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 59.54,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2
+    ],
+    "date": [
+     9
+    ],
+    "document_number": [
+     7
+    ],
+    "total": [
+     91
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.008,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.845
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "374": {
+  "fields": {
+   "vendor_name": "GARDENIA BAKERIES (KL) SDN BHD (139386 X)",
+   "vendor_address": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+   "document_number": "7005F711",
+   "date": "2017-10-05",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 51.42,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2
+    ],
+    "date": [
+     9
+    ],
+    "document_number": [
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "total": [
+     70
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.007,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.845
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "381": {
+  "fields": {
+   "vendor_name": "COSWAY (M) SDN BHD (50118-A)",
+   "vendor_address": "2ND FLOOR, WISMA COSWAY, JALAN RAJA CHULAN, 50200 KUALA LUMPUR, MALAYSIA.",
+   "document_number": "NO/DATE",
+   "date": "2016-12-06",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 105.57,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2
+    ],
+    "date": [
+     11
+    ],
+    "document_number": [
+     15
+    ],
+    "total": [
+     63
+    ]
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "total",
+     "message": "105.57 differs from the amount on the TOTAL line (10.56, 10.55)",
+     "severity": "error"
+    }
+   ],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "unverified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.009,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.783
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "395": {
+  "fields": {
+   "vendor_name": "YAM FRESH",
+   "vendor_address": "NO.145G, JALAN RIMBUNAN RAYA 1, LAMAN RIMBUNAN KEPONG, 52100 KUALA LUMPUR",
+   "document_number": "001-9822",
+   "date": "2016-07-31",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 10.5,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3
+    ],
+    "date": [
+     8
+    ],
+    "document_number": [
+     31
+    ],
+    "total": [
+     23
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.003,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "404": {
+  "fields": {
+   "vendor_name": "ANEKA INTERTRADE MARKETING SDN BHD (524463-X)",
+   "vendor_address": "WELLMART @ KP2",
+   "document_number": null,
+   "date": "2016-05-19",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 6.85,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1
+    ],
+    "date": [
+     9
+    ],
+    "total": [
+     29
+    ]
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "total",
+     "message": "6.85 differs from the amount on the TOTAL line (0.00)",
+     "severity": "error"
+    }
+   ],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "unverified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.861
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.078
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "406": {
+  "fields": {
+   "vendor_name": "MR. D.I.Y. (M) SDN BHD",
+   "vendor_address": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+   "document_number": null,
+   "date": "2016-05-22",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 21.5,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "date": [
+     31
+    ],
+    "total": [
+     24
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "428": {
+  "fields": {
+   "vendor_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "vendor_address": "16 MAY 2018 18:30 (867388-U) 12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR TAX INVOICE",
+   "document_number": "OR18051602160350",
+   "date": "2018-05-16",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 8.2,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "date": [
+     1
+    ],
+    "document_number": [
+     6
+    ],
+    "total": [
+     20
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.005,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.781
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "429": {
+  "fields": {
+   "vendor_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "vendor_address": "14 MAY 2018 18:10 (867388-U) 12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR TAX INVOICE",
+   "document_number": "OR18051402170467",
+   "date": "2018-05-14",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 8.9,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "date": [
+     1
+    ],
+    "document_number": [
+     6
+    ],
+    "total": [
+     20
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.005,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.781
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "431": {
+  "fields": {
+   "vendor_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "vendor_address": "10 MAY 2018 12:32 (867388-U) 12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR TAX INVOICE",
+   "document_number": "OR18051002160062",
+   "date": "2018-05-10",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 10.3,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "date": [
+     1
+    ],
+    "document_number": [
+     6
+    ],
+    "total": [
+     20
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.005,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.781
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "434": {
+  "fields": {
+   "vendor_name": "DE LUXE CIRCLE FRESH MART SDN BHD",
+   "vendor_address": "(MUTIARA RINI 16)",
+   "document_number": null,
+   "date": "2018-05-12",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 12.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1
+    ],
+    "date": [
+     8
+    ],
+    "total": [
+     22
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.308
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "437": {
+  "fields": {
+   "vendor_name": "GERBANG ALAF RESTAURANTS SDN BHD",
+   "vendor_address": "(65351-M) LICENSEE OF MCDONALD'S LEVEL 6, BANGUNAN TH, DAMANSARA UPTOWN3 NO.3, JALAN SS21/39,47400 PETA ING JAYA SELANGOR",
+   "document_number": "000960100030435",
+   "date": "2018-05-25",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 21.1,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "date": [
+     13
+    ],
+    "document_number": [
+     12
+    ],
+    "total": [
+     24
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.842
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "444": {
+  "fields": {
+   "vendor_name": "MR. D.I.Y. (M) SDN BHD",
+   "vendor_address": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+   "document_number": null,
+   "date": "2018-04-19",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 100.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "date": [
+     52
+    ],
+    "total": [
+     45
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "456": {
+  "fields": {
+   "vendor_name": "ENW HARDWARE CENTRE (M) SDN. BHD.",
+   "vendor_address": "NO: G3, BLK G, JLN PJU 1A/3, ARA DAMANSARA, 47301 PETALING JAYA, SELANGOR DARUL EHSAN.",
+   "document_number": null,
+   "date": "2018-04-09",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 51.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     3,
+     4,
+     5
+    ],
+    "date": [
+     7
+    ],
+    "total": [
+     38
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "459": {
+  "fields": {
+   "vendor_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "vendor_address": "13 MAY 2018 18:26 (867388-U) 12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR TAXINVOICE",
+   "document_number": "OR18051302170332",
+   "date": "2018-05-13",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 8.7,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "date": [
+     1
+    ],
+    "document_number": [
+     6
+    ],
+    "total": [
+     20
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.005,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.785
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "464": {
+  "fields": {
+   "vendor_name": "THE MARCO POLO KITCH",
+   "vendor_address": "BUKIT INDAH",
+   "document_number": null,
+   "date": "2018-05-06",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 100.15,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1
+    ],
+    "date": [
+     10
+    ],
+    "total": [
+     29
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.0,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.769
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.319
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "467": {
+  "fields": {
+   "vendor_name": "FARMASI LIGAMAS",
+   "vendor_address": "NO. 47, JALAN MERANTI 1A, BANDAR BARU UTAMA, 44300 BATANG KALI, SELANGOR.",
+   "document_number": null,
+   "date": "2018-05-20",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 25.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "date": [
+     11
+    ],
+    "total": [
+     24
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "472": {
+  "fields": {
+   "vendor_name": "SANYU SUPPLY SDN BHD (1135772-K)",
+   "vendor_address": "CASH SALES COUNTER 1. 2012-0029 RESTAURANT ORDER CHIT NCR 3.5\"X6\" 3 X 2.9000 8.70",
+   "document_number": "CS-SA-0079030",
+   "date": "2017-04-18",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 8.7,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     8
+    ],
+    "vendor_address": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "date": [
+     37
+    ],
+    "document_number": [
+     36
+    ],
+    "total": [
+     14
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.415
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.277
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "476": {
+  "fields": {
+   "vendor_name": "SANYU SUPPLY SDN BHD (1135772-K)",
+   "vendor_address": "CASH SALES COUNTER 1. 2011-0025 MAX STAPLE 10-1M 2 X 1.0000 2.00 SR",
+   "document_number": "CS-SA-0093978",
+   "date": "2017-07-05",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 2.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     8
+    ],
+    "vendor_address": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "date": [
+     36
+    ],
+    "document_number": [
+     35
+    ],
+    "total": [
+     13
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.415
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.309
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "485": {
+  "fields": {
+   "vendor_name": "SANYU SUPPLY SDN BHD (1135772-K)",
+   "vendor_address": "CASH SALES COUNTER 1. 5000-0001 PHOTOCOPY SERVICES - A4 SIZE 100 X 0.1000 10.00",
+   "document_number": "CS-SA-0112280",
+   "date": "2017-09-20",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 12.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     8
+    ],
+    "vendor_address": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "date": [
+     42
+    ],
+    "document_number": [
+     41
+    ],
+    "total": [
+     22
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.415
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.281
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "500": {
+  "fields": {
+   "vendor_name": "SANYU SUPPLY SDN BHD (1135772-K)",
+   "vendor_address": "CASH SALES COUNTER 1. 2012-0029 RESTAURANT ORDER CHIT NCR 3.5\"X6\" 3 X 2.9000 8.70",
+   "document_number": null,
+   "date": "2017-12-02",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 8.7,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     8
+    ],
+    "vendor_address": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "date": [
+     39
+    ],
+    "total": [
+     14
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.415
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.277
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "506": {
+  "fields": {
+   "vendor_name": "AIK HUAT HARDWARE",
+   "vendor_address": "ENTERPRISE (SETIA ALAM) SDN BHD 822737-X NO. 17-G, JALAN SETIA INDAH (X) U13/X, SETIA ALAM, SEKSYEN U13, 40170 SHAH ALAM,",
+   "document_number": "CSP0408083",
+   "date": "2017-09-28",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 14.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "date": [
+     11
+    ],
+    "document_number": [
+     30
+    ],
+    "total": [
+     21
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.006,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.515
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.794
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "508": {
+  "fields": {
+   "vendor_name": "AIK HUAT HARDWARE",
+   "vendor_address": "ENTERPRISE (SETIA ALAM) SDN BHD 822737-X NO. 17-G, JALAN SETIA INDAH (X) U13/X, SETIA ALAM, SEKSYEN U13, 40170 SHAH ALAM,",
+   "document_number": "CSP0415638",
+   "date": "2017-11-15",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 16.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "date": [
+     11
+    ],
+    "document_number": [
+     11
+    ],
+    "total": [
+     22
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.006,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.515
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.794
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "519": {
+  "fields": {
+   "vendor_name": "ESJAY FUEL ENTERPRISE",
+   "vendor_address": "CASHIER: 465 30-06-2018 09:09:49",
+   "document_number": "1-642195",
+   "date": "2018-06-30",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 50.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     5
+    ],
+    "vendor_address": [
+     8,
+     9
+    ],
+    "date": [
+     9
+    ],
+    "document_number": [
+     10
+    ],
+    "total": [
+     17
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.004,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.143
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "524": {
+  "fields": {
+   "vendor_name": "MOONLIGHT CAKE HOUSE SDN BHD",
+   "vendor_address": "862725-U",
+   "document_number": null,
+   "date": "2009-06-18",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 50.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1
+    ],
+    "date": [
+     9
+    ],
+    "total": [
+     54
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.049
+   },
+   "date": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "537": {
+  "fields": {
+   "vendor_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "vendor_address": "20 JUN 2018 18:15 (867388-U) 12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR TAX INVOICE",
+   "document_number": "OR18062002170346",
+   "date": "2018-06-20",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 8.2,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "date": [
+     1
+    ],
+    "document_number": [
+     6
+    ],
+    "total": [
+     21
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.005,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.777
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "544": {
+  "fields": {
+   "vendor_name": "RESTORAN DE COFFEE O",
+   "vendor_address": "NO 33, 35, G F,JALAN TEMENGGUNG 3/9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR",
+   "document_number": null,
+   "date": "2018-04-03",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 11.6,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3
+    ],
+    "date": [
+     9
+    ],
+    "total": [
+     36
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.994
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "548": {
+  "fields": {
+   "vendor_name": "RESTORAN WAN SHENG",
+   "vendor_address": "NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR",
+   "document_number": "1126479",
+   "date": "2018-05-05",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 19.4,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "date": [
+     10
+    ],
+    "document_number": [
+     7
+    ],
+    "total": [
+     37
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.004,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "553": {
+  "fields": {
+   "vendor_name": "SANG KEE CHERAS RESTAURANT",
+   "vendor_address": "(001910559-U) 69, JALAN TEMENGGUNG 3/9 BANDAR MAHKOTA CHERAS 43200 CHERAS SELANGOR",
+   "document_number": null,
+   "date": "2018-05-03",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 2.5,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "date": [
+     11
+    ],
+    "total": [
+     20
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.0,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.907
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "560": {
+  "fields": {
+   "vendor_name": "RESTORAN WAN SHENG",
+   "vendor_address": "NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR",
+   "document_number": "1183154",
+   "date": "2018-06-09",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 4.8,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "date": [
+     10
+    ],
+    "document_number": [
+     7
+    ],
+    "total": [
+     33
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.002,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "564": {
+  "fields": {
+   "vendor_name": "PROSPER NIAGA",
+   "vendor_address": "COMPANY NO : SA0099552-P LOT PT 1138 ,PT 33122, BANDAR MAHKOTA CHERAS 43200 CHERAS, SELANGOR",
+   "document_number": null,
+   "date": "2018-06-26",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 100.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "date": [
+     38
+    ],
+    "total": [
+     30
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.0,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.843
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "570": {
+  "fields": {
+   "vendor_name": "RESTORAN WAN SHENG",
+   "vendor_address": "NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR",
+   "document_number": "1201504",
+   "date": "2018-06-20",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 9.6,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "date": [
+     10
+    ],
+    "document_number": [
+     7
+    ],
+    "total": [
+     38
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.003,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "571": {
+  "fields": {
+   "vendor_name": "MIZU MENTAI SDN. BHD. (1248446-V)",
+   "vendor_address": "NO: 1-1&2 GROUND FLOOR, JLN TEMENGGUNG 13/9, 43200 CHERAS SELANGOR.",
+   "document_number": "V042-",
+   "date": "2018-06-04",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 68.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "date": [
+     12
+    ],
+    "document_number": [
+     56
+    ],
+    "total": [
+     58
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.004,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.755
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "573": {
+  "fields": {
+   "vendor_name": "MR. D.I.Y. (KUCHAI) SDN BHD",
+   "vendor_address": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+   "document_number": null,
+   "date": "2018-06-30",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 27.27,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "date": [
+     46
+    ],
+    "total": [
+     31
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.001,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "574": {
+  "fields": {
+   "vendor_name": "99 SPEED MART S/B (519537-X)",
+   "vendor_address": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1237-TMN INDAH PERDANA",
+   "document_number": "18385/103/T0148",
+   "date": "2018-05-02",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 23.6,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "date": [
+     9
+    ],
+    "document_number": [
+     6
+    ],
+    "total": [
+     11
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.002,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.756
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "579": {
+  "fields": {
+   "vendor_name": "MR. D.I.Y. (KUCHAI) SDN BHD",
+   "vendor_address": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+   "document_number": null,
+   "date": "2018-06-11",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 11.25,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "date": [
+     32
+    ],
+    "total": [
+     21
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.0,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "584": {
+  "fields": {
+   "vendor_name": "DION REALTIES SDN BHD (CO. NO:20154-T)",
+   "vendor_address": "MENARA DION #02-03, LEVEL 2, 27, JALAN SULTAN ISMAIL, 50250 KUALA LUMPUR.",
+   "document_number": "7698/0601/00601",
+   "date": "2018-05-28",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 10.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "date": [
+     9
+    ],
+    "document_number": [
+     8
+    ],
+    "total": [
+     18
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.003,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.712
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "587": {
+  "fields": {
+   "vendor_name": "DION REALTIES SDN BHD (CO. NO:20154-T)",
+   "vendor_address": "MENARA DION #02-03, LEVEL 2, 27, JALAN SULTAN ISMAIL, 50250 KUALA LUMPUR.",
+   "document_number": "4953/0602/00602",
+   "date": "2018-06-25",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 10.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "date": [
+     9
+    ],
+    "document_number": [
+     8
+    ],
+    "total": [
+     18
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.003,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.712
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "590": {
+  "fields": {
+   "vendor_name": "OGN GROUP SDN BHD",
+   "vendor_address": "ROC: 1026984-X NO.29M,JALAN DINAR G U3/G,SEKSYEN U3, SUBANG PERDANA, 40150 SHAH ALAM",
+   "document_number": null,
+   "date": "1479-01-03",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 28.3,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "date": [
+     9
+    ],
+    "total": [
+     36
+    ]
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "total",
+     "message": "28.30 differs from the amount on the TOTAL line (0.00)",
+     "severity": "error"
+    }
+   ],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "unverified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.0,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.89
+   },
+   "date": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "596": {
+  "fields": {
+   "vendor_name": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD",
+   "vendor_address": "(1120908-M) NO.1, TAMAN SRI DENGKIL, JALAN AIR HITAM 43800 DENGKIL, SELANGOR.",
+   "document_number": "V001-539829",
+   "date": "2018-06-05",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 52.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3
+    ],
+    "date": [
+     10
+    ],
+    "document_number": [
+     7
+    ],
+    "total": [
+     34
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.0,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.908
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "610": {
+  "fields": {
+   "vendor_name": "GH DISTRIBUTOR & MARKETING SDN BHD",
+   "vendor_address": "(1097826-H) 216, MACALISTER ROAD, 10400 PENANG.",
+   "document_number": null,
+   "date": "2018-06-20",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 85.2,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     2,
+     3
+    ],
+    "date": [
+     13
+    ],
+    "total": [
+     37
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.0,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.723
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "617": {
+  "fields": {
+   "vendor_name": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD",
+   "vendor_address": "(1120908-M) NO.1, TAMAN SRI DENGKIL, JALAN AIR HITAM 43800 DENGKIL, SELANGOR.",
+   "document_number": "V001-540401",
+   "date": "2018-06-14",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 59.0,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3
+    ],
+    "date": [
+     10
+    ],
+    "document_number": [
+     7
+    ],
+    "total": [
+     40
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.0,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.908
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "621": {
+  "fields": {
+   "vendor_name": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD",
+   "vendor_address": "(1120908-M) NO.1, TAMAN SRI DENGKIL, JALAN AIR HITAM 43800 DENGKIL, SELANGOR.",
+   "document_number": "V001-540417",
+   "date": "2018-06-15",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 148.5,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3
+    ],
+    "date": [
+     10
+    ],
+    "document_number": [
+     7
+    ],
+    "total": [
+     33
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "rules",
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "llm_seconds": 0.0,
+   "models": []
+  },
+  "seconds": 0.0,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.914
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ }
+}

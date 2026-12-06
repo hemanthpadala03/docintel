@@ -1,0 +1,129 @@
+{
+ "extraction": {
+  "rules__tesseract": {
+   "label": "Rules (Tesseract OCR)",
+   "docs": 51,
+   "models": [],
+   "exact": {
+    "company": 0.3333333333333333,
+    "address": 0.13725490196078433,
+    "date": 0.6666666666666666,
+    "total": 0.5098039215686274
+   },
+   "soft": {
+    "company": 0.7569803921568627,
+    "address": 0.7510980392156862,
+    "date": 0.6666666666666666,
+    "total": 0.5098039215686274
+   },
+   "all_fields": 0.0196078431372549,
+   "mean_exact": 0.4117647058823529,
+   "repaired": 0,
+   "failed": 0,
+   "flagged": 5,
+   "tokens_per_doc": 0.0,
+   "llm_calls_per_doc": 0.0,
+   "seconds_per_doc": 0.0016862745098039217,
+   "flags": {
+    "caught": 5,
+    "false_alarm": 0,
+    "missed": 115
+   }
+  },
+  "llm__tesseract": {
+   "label": "LLM (Tesseract OCR)",
+   "docs": 51,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "exact": {
+    "company": 0.5686274509803921,
+    "address": 0.27450980392156865,
+    "date": 0.7058823529411765,
+    "total": 0.6274509803921569
+   },
+   "soft": {
+    "company": 0.894921568627451,
+    "address": 0.929313725490196,
+    "date": 0.7058823529411765,
+    "total": 0.6274509803921569
+   },
+   "all_fields": 0.11764705882352941,
+   "mean_exact": 0.5441176470588236,
+   "repaired": 0,
+   "failed": 0,
+   "flagged": 36,
+   "tokens_per_doc": 1346.137254901961,
+   "llm_calls_per_doc": 1.0,
+   "seconds_per_doc": 6.884803921568627,
+   "flags": {
+    "caught": 20,
+    "false_alarm": 8,
+    "missed": 73
+   }
+  },
+  "llm_validate__tesseract": {
+   "label": "LLM + validation (Tesseract OCR)",
+   "docs": 51,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "exact": {
+    "company": 0.5294117647058824,
+    "address": 0.29411764705882354,
+    "date": 0.6862745098039216,
+    "total": 0.6078431372549019
+   },
+   "soft": {
+    "company": 0.8326666666666667,
+    "address": 0.9300196078431372,
+    "date": 0.6862745098039216,
+    "total": 0.6078431372549019
+   },
+   "all_fields": 0.09803921568627451,
+   "mean_exact": 0.5294117647058824,
+   "repaired": 25,
+   "failed": 0,
+   "flagged": 21,
+   "tokens_per_doc": 2152.294117647059,
+   "llm_calls_per_doc": 1.5294117647058822,
+   "seconds_per_doc": 11.292156862745097,
+   "flags": {
+    "caught": 5,
+    "false_alarm": 4,
+    "missed": 91
+   }
+  },
+  "rules__reference": {
+   "label": "Rules (reference OCR)",
+   "docs": 51,
+   "models": [],
+   "exact": {
+    "company": 0.6078431372549019,
+    "address": 0.4117647058823529,
+    "date": 0.9607843137254902,
+    "total": 0.7647058823529411
+   },
+   "soft": {
+    "company": 0.8755098039215687,
+    "address": 0.8586666666666667,
+    "date": 0.9607843137254902,
+    "total": 0.7647058823529411
+   },
+   "all_fields": 0.11764705882352941,
+   "mean_exact": 0.6862745098039216,
+   "repaired": 0,
+   "failed": 0,
+   "flagged": 0,
+   "tokens_per_doc": 0.0,
+   "llm_calls_per_doc": 0.0,
+   "seconds_per_doc": 0.002196078431372549,
+   "flags": {
+    "caught": 0,
+    "false_alarm": 0,
+    "missed": 64
+   }
+  }
+ },
+ "qa": {}
+}

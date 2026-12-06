@@ -1,0 +1,5010 @@
+{
+ "023": {
+  "fields": {
+   "vendor_name": "TEO HENG STATIONERY & BOOKS",
+   "vendor_address": "NO, 53, JALAN BESAR, 45600 BATANG BERJUNTAI SELANGOR DARUL EHSAN",
+   "document_number": "S1801/26821",
+   "date": "2018-01-17",
+   "currency": null,
+   "subtotal": 26.0,
+   "tax": 1.56,
+   "total": 27.55,
+   "line_items": [
+    {
+     "description": "LION FILE 220*307 LAMINATING FILM",
+     "quantity": 1.0,
+     "unit_price": null,
+     "amount": 26.0
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3
+    ],
+    "document_number": [
+     8
+    ],
+    "date": [
+     8
+    ],
+    "subtotal": [
+     14
+    ],
+    "tax": [
+     15
+    ],
+    "total": [
+     18
+    ],
+    "line_items": [
+     12,
+     13
+    ]
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "total",
+     "message": "the amount 27.55 does not appear in the document",
+     "severity": "error"
+    }
+   ],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "unverified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 1950,
+   "output_tokens": 823,
+   "llm_calls": 2,
+   "llm_seconds": 2.591,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 16.786,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.976
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "038": {
+  "fields": {
+   "vendor_name": "YHM Aeon Tebrau City",
+   "vendor_address": "S117, Second Floor, Aeon Tebrau City, 1, Jalan Desa Tebrau, Taman Desa Tebrau, 81100 Johor Bahru, Johor.",
+   "document_number": "1000219",
+   "date": null,
+   "currency": "MYR",
+   "subtotal": null,
+   "tax": null,
+   "total": null,
+   "line_items": [
+    {
+     "description": "FG-H00001",
+     "quantity": null,
+     "unit_price": 9.8,
+     "amount": 8.8
+    },
+    {
+     "description": "FG-HODIO0",
+     "quantity": 1.0,
+     "unit_price": 2.8,
+     "amount": 2.8
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "document_number": [
+     6
+    ],
+    "currency": [
+     19
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "missing",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "missing"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 1742,
+   "output_tokens": 823,
+   "llm_calls": 2,
+   "llm_seconds": 2.421,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 15.601,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "040": {
+  "fields": {
+   "vendor_name": "THREE STOOGES BISTRO & CAFE",
+   "vendor_address": "109, SS21/1A, DAMANSARA UTAMA",
+   "document_number": "00012916",
+   "date": "2018-03-12",
+   "currency": "RM",
+   "subtotal": 295.0,
+   "tax": 19.47,
+   "total": null,
+   "line_items": [
+    {
+     "description": "HH GUINESS 12 GLASSES",
+     "quantity": 1.0,
+     "unit_price": 160.0,
+     "amount": 160.0
+    },
+    {
+     "description": "HH TIGER 12 GLASSES",
+     "quantity": 1.0,
+     "unit_price": 145.0,
+     "amount": 145.0
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     0,
+     1
+    ],
+    "vendor_address": [
+     2,
+     3
+    ],
+    "document_number": [
+     6
+    ],
+    "date": [
+     7
+    ],
+    "currency": [
+     9
+    ],
+    "subtotal": [
+     13
+    ],
+    "tax": [
+     15
+    ],
+    "total": [],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "missing"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 1705,
+   "output_tokens": 982,
+   "llm_calls": 2,
+   "llm_seconds": 2.862,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 16.118,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.65
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "047": {
+  "fields": {
+   "vendor_name": "RESTAURANT SII",
+   "vendor_address": "K3-113, JL TBRAKTH. SULTAN 80300 JOHOR BAHRU JOHOR",
+   "document_number": "0001",
+   "date": "2018-03-09",
+   "currency": "RM",
+   "subtotal": null,
+   "tax": null,
+   "total": 170.0,
+   "line_items": [
+    {
+     "description": "OPT.O& = RH",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 149.0
+    },
+    {
+     "description": "DPT.O4 = RN",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 21.0
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "document_number": [
+     7
+    ],
+    "date": [
+     7
+    ],
+    "currency": [
+     12
+    ],
+    "total": [
+     12
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "total",
+     "message": "the amount 170.00 does not appear in the document",
+     "severity": "error"
+    }
+   ],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "unverified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 1433,
+   "output_tokens": 748,
+   "llm_calls": 2,
+   "llm_seconds": 2.475,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 10.067,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.839
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.929
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "049": {
+  "fields": {
+   "vendor_name": "PERNIAGAAN ZHENG HUI",
+   "vendor_address": "NO.69 JALAN PERMAS 9/6 BANDAR BARU PERMAS JAYA 81750 JOHOR BAHRU",
+   "document_number": "6800086208",
+   "date": "2018-03-16",
+   "currency": "RM",
+   "subtotal": 7.56,
+   "tax": 0.45,
+   "total": 8.0,
+   "line_items": [
+    {
+     "description": "3934",
+     "quantity": 1.0,
+     "unit_price": 7.86,
+     "amount": null
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "document_number": [
+     9
+    ],
+    "date": [
+     10
+    ],
+    "currency": [
+     17
+    ],
+    "subtotal": [
+     17
+    ],
+    "tax": [
+     19
+    ],
+    "total": [
+     21
+    ],
+    "line_items": [
+     14
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 778,
+   "output_tokens": 543,
+   "llm_calls": 1,
+   "llm_seconds": 1.276,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 4.916,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.969
+   },
+   "date": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "050": {
+  "fields": {
+   "vendor_name": "Timeless Kitchenette Sdn Bhd",
+   "vendor_address": "Lot 50, Floor T2,Sky avenue Genting Highlands Pahang, 69000 Pahang Nataysia",
+   "document_number": "000039121",
+   "date": "2018-03-23",
+   "currency": null,
+   "subtotal": 593.1,
+   "tax": 33.57,
+   "total": 593.1,
+   "line_items": [
+    {
+     "description": "Apple - 350m)",
+     "quantity": 1.0,
+     "unit_price": 13.9,
+     "amount": 13.9
+    },
+    {
+     "description": "Sour Apple Nojito",
+     "quantity": 1.0,
+     "unit_price": 18.9,
+     "amount": 18.9
+    },
+    {
+     "description": "Berry Easy",
+     "quantity": 1.0,
+     "unit_price": 18.9,
+     "amount": 18.9
+    },
+    {
+     "description": "Aust Rib-eye Steak",
+     "quantity": 1.0,
+     "unit_price": 74.9,
+     "amount": 74.9
+    },
+    {
+     "description": "Fruity Garden Salad",
+     "quantity": 1.0,
+     "unit_price": 21.9,
+     "amount": 21.9
+    },
+    {
+     "description": "HK Asahi 1+1/2",
+     "quantity": 2.0,
+     "unit_price": null,
+     "amount": 77.8
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     3
+    ],
+    "vendor_address": [
+     5,
+     6,
+     7
+    ],
+    "document_number": [
+     9
+    ],
+    "date": [
+     10
+    ],
+    "subtotal": [
+     23
+    ],
+    "tax": [
+     24
+    ],
+    "total": [
+     26
+    ]
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "line_items",
+     "message": "line items add up to 226.30, not to the subtotal/total",
+     "severity": "warning"
+    }
+   ],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 744,
+   "output_tokens": 779,
+   "llm_calls": 1,
+   "llm_seconds": 1.915,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 8.531,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.973
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "059": {
+  "fields": {
+   "vendor_name": "Triple Six Point Enterprise 666",
+   "vendor_address": "No 148 18 Jalan Permas 4/3 Bandar Baru Permas Jay",
+   "document_number": "REC-0045016",
+   "date": "2018-03-26",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": 7.6,
+   "line_items": [
+    {
+     "description": "Hey Song Camellia green tea 580ml",
+     "quantity": 2.0,
+     "unit_price": 3.8,
+     "amount": 7.6
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     2
+    ],
+    "document_number": [
+     4
+    ],
+    "date": [
+     5
+    ],
+    "total": [
+     14
+    ],
+    "line_items": [
+     9,
+     10,
+     11,
+     12,
+     14
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 580,
+   "output_tokens": 405,
+   "llm_calls": 1,
+   "llm_seconds": 1.005,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 5.623,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.949
+   },
+   "date": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "060": {
+  "fields": {
+   "vendor_name": "BENS INDEPENDENT GROCER SDN. BHD",
+   "vendor_address": "Lot 6, Jalan Batai, Plaza Batai, Damansara Heights 50490, Kuala Lumpur",
+   "document_number": "BATO2201803120255",
+   "date": "2018-03-12",
+   "currency": null,
+   "subtotal": null,
+   "tax": 3.03,
+   "total": 77.2,
+   "line_items": [
+    {
+     "description": "Dole Pineapple Pcs",
+     "quantity": 3.0,
+     "unit_price": 7.9,
+     "amount": 23.7
+    },
+    {
+     "description": "Evian Mineral Water 6x1.25L",
+     "quantity": 1.0,
+     "unit_price": 53.5,
+     "amount": 53.5
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     3,
+     4,
+     5
+    ],
+    "document_number": [
+     30
+    ],
+    "date": [
+     8
+    ],
+    "tax": [
+     21
+    ],
+    "total": [
+     16
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 818,
+   "output_tokens": 641,
+   "llm_calls": 1,
+   "llm_seconds": 1.86,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 7.477,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "061": {
+  "fields": {
+   "vendor_name": "Nando's Chickenland Malaysia Sdn Bhd",
+   "vendor_address": "Nando's 1 Mont Kiara Unit G-13, Ground Floor, No.1 Jin Kiara, Mont Kiara 50480 Kuala Lumpur",
+   "document_number": "1",
+   "date": "2018-03-28",
+   "currency": "RM",
+   "subtotal": 129.3,
+   "tax": 7.3,
+   "total": 129.3,
+   "line_items": [
+    {
+     "description": "DELIVERY CHG",
+     "quantity": 1.0,
+     "unit_price": 4.0,
+     "amount": 4.0
+    },
+    {
+     "description": "1/4 Chicken",
+     "quantity": 4.0,
+     "unit_price": 17.9,
+     "amount": 71.6
+    },
+    {
+     "description": "1/4 Chicken",
+     "quantity": 3.0,
+     "unit_price": 17.9,
+     "amount": 53.7
+    },
+    {
+     "description": "Coleslaw(R)-TC",
+     "quantity": null,
+     "unit_price": null,
+     "amount": null
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     2,
+     3
+    ],
+    "vendor_address": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "document_number": [
+     16
+    ],
+    "date": [
+     13
+    ],
+    "currency": [
+     38,
+     39
+    ],
+    "subtotal": [
+     25
+    ],
+    "tax": [
+     27
+    ],
+    "total": [
+     26
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 908,
+   "output_tokens": 613,
+   "llm_calls": 1,
+   "llm_seconds": 1.816,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 8.423,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.857
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "062": {
+  "fields": {
+   "vendor_name": "99 SPEED MART S/B",
+   "vendor_address": "LOT P.T, 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR",
+   "document_number": "18341/103/70138",
+   "date": "2018-03-19",
+   "currency": "RM",
+   "subtotal": null,
+   "tax": null,
+   "total": 11.48,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "document_number": [
+     7
+    ],
+    "date": [
+     8
+    ],
+    "currency": [
+     9,
+     10,
+     12
+    ],
+    "total": [
+     9
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 625,
+   "output_tokens": 301,
+   "llm_calls": 1,
+   "llm_seconds": 0.788,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 5.365,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.834
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "063": {
+  "fields": {
+   "vendor_name": "PETRODELI ENIERPRISE",
+   "vendor_address": "LOT 485. TNN LEMBAH KERAMAT JEN ULU KELANG 54200 KUALA LUMPUR",
+   "document_number": "60000152273",
+   "date": null,
+   "currency": "EUR",
+   "subtotal": null,
+   "tax": 0.0,
+   "total": 85.54,
+   "line_items": [
+    {
+     "description": "FuelSave 95 Rn",
+     "quantity": 39.42,
+     "unit_price": 2.17,
+     "amount": 85.54
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     3,
+     4,
+     5
+    ],
+    "document_number": [
+     8
+    ],
+    "currency": [
+     10
+    ],
+    "tax": [
+     15
+    ],
+    "total": [
+     16
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "missing",
+    "subtotal": "missing",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 722,
+   "output_tokens": 727,
+   "llm_calls": 1,
+   "llm_seconds": 1.691,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 5.281,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.95
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.943
+   },
+   "date": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "064": {
+  "fields": {
+   "vendor_name": "SUN WONG KUT SDN BHD",
+   "vendor_address": "176 JLN SUNGET BESI 57100 KUALA LUMPUR",
+   "document_number": "60000483942",
+   "date": "2018-02-21",
+   "currency": "RM",
+   "subtotal": null,
+   "tax": 0.0,
+   "total": 88.17,
+   "line_items": [
+    {
+     "description": "Pump # 07 FuelSave 95 RN 8688 17 C",
+     "quantity": 39.54,
+     "unit_price": 2.23,
+     "amount": 88.17
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     3,
+     4
+    ],
+    "document_number": [
+     7
+    ],
+    "date": [
+     19
+    ],
+    "currency": [
+     14
+    ],
+    "tax": [
+     13
+    ],
+    "total": [
+     14
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 696,
+   "output_tokens": 395,
+   "llm_calls": 1,
+   "llm_seconds": 1.444,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 8.054,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.974
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "066": {
+  "fields": {
+   "vendor_name": "PASARAYA BORONG PINTAR SDN BHD",
+   "vendor_address": "NO 19-G&19-1&19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMA!",
+   "document_number": "124525-H",
+   "date": "2018-03-14",
+   "currency": null,
+   "subtotal": null,
+   "tax": 0.0,
+   "total": 8.2,
+   "line_items": [
+    {
+     "description": "WALL'S TOPTEN CHOCOLATE 73ML",
+     "quantity": 1.0,
+     "unit_price": 1.6,
+     "amount": 1.6
+    },
+    {
+     "description": "WALL'S TOPTEN CHOCOLATE 73ML",
+     "quantity": 1.0,
+     "unit_price": 1.6,
+     "amount": 1.6
+    },
+    {
+     "description": "MAGNUM ALMOND 90ML",
+     "quantity": 1.0,
+     "unit_price": 4.5,
+     "amount": 4.5
+    },
+    {
+     "description": "Cloud 9 plus 22g",
+     "quantity": 1.0,
+     "unit_price": 0.5,
+     "amount": 0.5
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     0,
+     1
+    ],
+    "vendor_address": [
+     3,
+     4
+    ],
+    "document_number": [
+     2
+    ],
+    "date": [
+     7
+    ],
+    "tax": [
+     27
+    ],
+    "total": [
+     22
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 829,
+   "output_tokens": 707,
+   "llm_calls": 1,
+   "llm_seconds": 1.99,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 6.579,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.968
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "070": {
+  "fields": {
+   "vendor_name": null,
+   "vendor_address": "LOT FT. 2BII, JALAN ANSS TAMAN BERKELEY 4 150 KLANG, SELANGOR",
+   "document_number": "18299/182/T6230",
+   "date": null,
+   "currency": "RM",
+   "subtotal": null,
+   "tax": null,
+   "total": 141.58,
+   "line_items": [
+    {
+     "description": "S X",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 12.56
+    },
+    {
+     "description": "YONGCHUN LOKAM MNDRN",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 79.9
+    },
+    {
+     "description": "5 X",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 15.8
+    }
+   ],
+   "evidence": {
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "document_number": [
+     6
+    ],
+    "currency": [
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "total": [
+     13
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "line_items",
+     "message": "line items add up to 108.26, not to the subtotal/total",
+     "severity": "warning"
+    }
+   ],
+   "status": {
+    "vendor_name": "missing",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "missing",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 1728,
+   "output_tokens": 1063,
+   "llm_calls": 2,
+   "llm_seconds": 3.451,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 17.708,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.748
+   },
+   "date": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "071": {
+  "fields": {
+   "vendor_name": "AEON CO.",
+   "vendor_address": "SRD FLR, AEON TAMAN MALURT SC JUN JEJAKA, TAMAN MALURI CHERAS, 56100 KUALA LUMPUR",
+   "document_number": "2018021951320026157",
+   "date": null,
+   "currency": "SR",
+   "subtotal": 17.76,
+   "tax": 0.59,
+   "total": 17.76,
+   "line_items": [
+    {
+     "description": "000004089728",
+     "quantity": 1.0,
+     "unit_price": null,
+     "amount": null
+    },
+    {
+     "description": "000007572029",
+     "quantity": 1.0,
+     "unit_price": null,
+     "amount": null
+    },
+    {
+     "description": "tx 000006731878",
+     "quantity": null,
+     "unit_price": null,
+     "amount": null
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     27,
+     28
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3
+    ],
+    "document_number": [
+     18
+    ],
+    "currency": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     20,
+     21
+    ],
+    "subtotal": [
+     13
+    ],
+    "tax": [
+     21
+    ],
+    "total": [
+     14
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "vendor_name",
+     "message": "'AEON CO.' was not found in the document text",
+     "severity": "error"
+    }
+   ],
+   "status": {
+    "vendor_name": "unverified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "missing",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 1973,
+   "output_tokens": 1060,
+   "llm_calls": 2,
+   "llm_seconds": 2.802,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 17.0,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.609
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.951
+   },
+   "date": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "074": {
+  "fields": {
+   "vendor_name": "GL HANDICRAFT & TAILORING",
+   "vendor_address": "19, JALAN KANCIL, OFF JALAN PUD, 59700 KUALA LUMPUR MALAYSIA",
+   "document_number": "GS 70072",
+   "date": null,
+   "currency": "RM",
+   "subtotal": 102.0,
+   "tax": 96.23,
+   "total": 402.0,
+   "line_items": [
+    {
+     "description": "SAFETY PINS BUTTERFLY - 5",
+     "quantity": null,
+     "unit_price": 17.0,
+     "amount": 102.0
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "document_number": [
+     9
+    ],
+    "currency": [
+     12
+    ],
+    "subtotal": [
+     15
+    ],
+    "tax": [
+     16
+    ],
+    "total": [
+     17
+    ],
+    "description": [
+     13
+    ],
+    "unit_price": [
+     14
+    ],
+    "amount": [
+     14
+    ]
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "total",
+     "message": "subtotal 102.00 + tax 96.23 does not give the total 402.00 (and the subtotal is not the total either)",
+     "severity": "error"
+    }
+   ],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "missing",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "unverified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 1769,
+   "output_tokens": 1039,
+   "llm_calls": 2,
+   "llm_seconds": 2.878,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 15.747,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.98
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.959
+   },
+   "date": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "079": {
+  "fields": {
+   "vendor_name": "MR.D.I.\u00a5(M)SDN BHD",
+   "vendor_address": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+   "document_number": null,
+   "date": null,
+   "currency": "RM",
+   "subtotal": null,
+   "tax": 0.9,
+   "total": 15.9,
+   "line_items": [
+    {
+     "description": "TOILET BRUSH",
+     "quantity": 1.0,
+     "unit_price": 2.7,
+     "amount": 2.7
+    },
+    {
+     "description": "CEMENT KN BLK-2",
+     "quantity": 1.0,
+     "unit_price": 1.6,
+     "amount": 1.6
+    },
+    {
+     "description": "HSS TWIST DRILL 5.5%",
+     "quantity": 1.0,
+     "unit_price": 3.3,
+     "amount": 3.3
+    },
+    {
+     "description": "HSS TWIST DRILL 6*1",
+     "quantity": 1.0,
+     "unit_price": 3.68,
+     "amount": 3.68
+    },
+    {
+     "description": "CURTAIN STRAPS",
+     "quantity": null,
+     "unit_price": 2.5,
+     "amount": 15.0
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "currency": [
+     24,
+     28
+    ],
+    "tax": [
+     28
+    ],
+    "total": [
+     24
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "line_items",
+     "message": "line items add up to 26.28, not to the subtotal/total",
+     "severity": "warning"
+    }
+   ],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "missing",
+    "subtotal": "missing",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 2313,
+   "output_tokens": 1341,
+   "llm_calls": 2,
+   "llm_seconds": 4.21,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 21.42,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.944
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "083": {
+  "fields": {
+   "vendor_name": "OPAC MARKETING SDN BHD",
+   "vendor_address": "JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+   "document_number": null,
+   "date": "2017-05-30",
+   "currency": "RM",
+   "subtotal": null,
+   "tax": 1.07,
+   "total": 18.8,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1
+    ],
+    "date": [
+     6
+    ],
+    "currency": [
+     21
+    ],
+    "tax": [
+     19
+    ],
+    "total": [
+     21
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 857,
+   "output_tokens": 509,
+   "llm_calls": 1,
+   "llm_seconds": 1.968,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 8.6,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.936
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.958
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "088": {
+  "fields": {
+   "vendor_name": "TKANO HANDEL SDN BHD",
+   "vendor_address": "IKEA Cheras No 2A 68) hecrete Sy n Malur 59100 KUALA LUMPUR",
+   "document_number": "0000000011000140428",
+   "date": "2017-08-09",
+   "currency": "RM",
+   "subtotal": 94.16,
+   "tax": 5.64,
+   "total": 99.8,
+   "line_items": [
+    {
+     "description": "BAGIS COAT-HANGER CH",
+     "quantity": 2.0,
+     "unit_price": 4.9,
+     "amount": 9.8
+    },
+    {
+     "description": "TEODORES CH",
+     "quantity": null,
+     "unit_price": 90.0,
+     "amount": 90.0
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "document_number": [
+     7
+    ],
+    "date": [
+     8
+    ],
+    "currency": [
+     14
+    ],
+    "subtotal": [
+     17
+    ],
+    "tax": [
+     18
+    ],
+    "total": [
+     16
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 681,
+   "output_tokens": 632,
+   "llm_calls": 1,
+   "llm_seconds": 1.619,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 5.278,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.95
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.649
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "092": {
+  "fields": {
+   "vendor_name": "ADVANCO COMPANY",
+   "vendor_address": "NO 183, Jalan Wangsa Delima 12 Wangsa Link, Wangsa Maju, 53300 Kuala Lumpur",
+   "document_number": "398313",
+   "date": "2018-03-23",
+   "currency": null,
+   "subtotal": 78.3,
+   "tax": null,
+   "total": 83.0,
+   "line_items": [
+    {
+     "description": "FUJI XEROX EVERYDAY A4 70GSM \u00a3 SR",
+     "quantity": 5.0,
+     "unit_price": 11.0,
+     "amount": 55.0
+    },
+    {
+     "description": "CANON PG-47BK E400 BLACK FINE SR",
+     "quantity": 1.0,
+     "unit_price": 29.0,
+     "amount": 29.0
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "document_number": [
+     5
+    ],
+    "date": [
+     8
+    ],
+    "subtotal": [
+     25
+    ],
+    "total": [
+     20
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "line_items",
+     "message": "line items add up to 84.00, not to the subtotal/total",
+     "severity": "warning"
+    }
+   ],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "verified",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 1880,
+   "output_tokens": 925,
+   "llm_calls": 2,
+   "llm_seconds": 2.926,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 17.095,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.98
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "095": {
+  "fields": {
+   "vendor_name": "POPULAR BOOK.",
+   "vendor_address": "No 8, Jalan 7/1198, Desa Tun Razek 6000 Kuala Lumpur, Nalaysis",
+   "document_number": "7010385094",
+   "date": "2018-01-07",
+   "currency": "RM",
+   "subtotal": null,
+   "tax": null,
+   "total": 3.45,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     4,
+     5
+    ],
+    "document_number": [
+     8
+    ],
+    "date": [
+     8
+    ],
+    "currency": [
+     13
+    ],
+    "total": [
+     15
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 1782,
+   "output_tokens": 715,
+   "llm_calls": 2,
+   "llm_seconds": 2.205,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 14.48,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.6
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.803
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "096": {
+  "fields": {
+   "vendor_name": "POPULAR BOOK CO. (M) SDN BHD",
+   "vendor_address": "No 8, Jalan 7/118B, Desa Tun Razak 56000 Kuala Lumpur, Malaysia",
+   "document_number": "0010111111",
+   "date": "2018-03-29",
+   "currency": "RM",
+   "subtotal": null,
+   "tax": 0.55,
+   "total": 9.65,
+   "line_items": [
+    {
+     "description": "PB SHT/P 11H A4 10'S C/O.",
+     "quantity": 2.0,
+     "unit_price": 3.5,
+     "amount": 7.0
+    },
+    {
+     "description": "R RING 500'S",
+     "quantity": 1.0,
+     "unit_price": 22.65,
+     "amount": 22.65
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     1,
+     2
+    ],
+    "vendor_address": [
+     5,
+     6
+    ],
+    "document_number": [
+     9
+    ],
+    "date": [
+     9
+    ],
+    "currency": [
+     15
+    ],
+    "tax": [
+     20
+    ],
+    "total": [
+     15
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "total",
+     "message": "total 9.65 is smaller than a line item (22.65)",
+     "severity": "error"
+    },
+    {
+     "field": "line_items",
+     "message": "line items add up to 29.65, not to the subtotal/total",
+     "severity": "warning"
+    }
+   ],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 1839,
+   "output_tokens": 953,
+   "llm_calls": 2,
+   "llm_seconds": 3.957,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 12.542,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "099": {
+  "fields": {
+   "vendor_name": "SYARIKAT PERNIAGAAN GIN KEE",
+   "vendor_address": "NO 290, JALAN AIR PANAS. SETAPAK, 53200, KUALA LUMPUR.",
+   "document_number": "S00011983",
+   "date": "2017-12-04",
+   "currency": "RM",
+   "subtotal": 45.0,
+   "tax": 2.7,
+   "total": 47.7,
+   "line_items": [
+    {
+     "description": "25KG SIKA CREAM",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 45.0
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     2
+    ],
+    "vendor_address": [
+     4,
+     5,
+     6
+    ],
+    "document_number": [
+     11
+    ],
+    "date": [
+     11
+    ],
+    "currency": [
+     27
+    ],
+    "subtotal": [
+     27
+    ],
+    "tax": [
+     27
+    ],
+    "total": [
+     22
+    ],
+    "line_items": [
+     16
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 809,
+   "output_tokens": 552,
+   "llm_calls": 1,
+   "llm_seconds": 1.444,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 6.121,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "105": {
+  "fields": {
+   "vendor_name": "SWEET FOREST CAFE",
+   "vendor_address": "NO 21,JLN BUNGA KANTAN TAMAN P.RAMLEE SETAPAK 53008 KUALA LUMPUR.",
+   "document_number": "593101",
+   "date": "2018-02-14",
+   "currency": "SR",
+   "subtotal": 28.58,
+   "tax": 1.72,
+   "total": 30.3,
+   "line_items": [
+    {
+     "description": "Smoked Duck Spaghetti",
+     "quantity": 1.0,
+     "unit_price": 12.58,
+     "amount": 12.5
+    },
+    {
+     "description": "Hot Green Tea",
+     "quantity": 1.0,
+     "unit_price": 3.8,
+     "amount": 3.06
+    },
+    {
+     "description": "Coffee(H)",
+     "quantity": 1.0,
+     "unit_price": 4.9,
+     "amount": 4.9
+    },
+    {
+     "description": "Rendang Chicken Rice",
+     "quantity": 1.0,
+     "unit_price": 9.9,
+     "amount": 9.96
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     3
+    ],
+    "vendor_address": [
+     4,
+     5,
+     6
+    ],
+    "document_number": [
+     10
+    ],
+    "date": [
+     11
+    ],
+    "currency": [
+     15
+    ],
+    "subtotal": [
+     23
+    ],
+    "tax": [
+     24
+    ],
+    "total": [
+     25
+    ]
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "line_items",
+     "message": "line items add up to 30.42, not to the subtotal/total",
+     "severity": "warning"
+    }
+   ],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 818,
+   "output_tokens": 718,
+   "llm_calls": 1,
+   "llm_seconds": 2.218,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 7.904,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.969
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "120": {
+  "fields": {
+   "vendor_name": "SYARIKAT PERNIAGAAN GIN KEE",
+   "vendor_address": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",
+   "document_number": "CS00012727",
+   "date": "2018-01-13",
+   "currency": "RM",
+   "subtotal": 6.0,
+   "tax": 0.36,
+   "total": 6.36,
+   "line_items": [
+    {
+     "description": "GLOVE T2007PER",
+     "quantity": 3.0,
+     "unit_price": null,
+     "amount": 6.36
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     2
+    ],
+    "vendor_address": [
+     4,
+     5,
+     6
+    ],
+    "document_number": [
+     11
+    ],
+    "date": [
+     11
+    ],
+    "currency": [
+     22
+    ],
+    "subtotal": [
+     18
+    ],
+    "tax": [
+     20
+    ],
+    "total": [
+     22
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 774,
+   "output_tokens": 577,
+   "llm_calls": 1,
+   "llm_seconds": 1.601,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 7.305,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "126": {
+  "fields": {
+   "vendor_name": "SYARIKAT PERNIAGAAN GIN KEE",
+   "vendor_address": "NO 290, JALAN AIR PANAS, SETAPAK, 3200, KUALA LUMPUR.",
+   "document_number": "CS00013118",
+   "date": "2018-02-03",
+   "currency": "SR",
+   "subtotal": 57.5,
+   "tax": 3.45,
+   "total": 60.95,
+   "line_items": [
+    {
+     "description": "12M WIRE ROPE CLIP",
+     "quantity": 2.0,
+     "unit_price": 4.77,
+     "amount": 9.54
+    },
+    {
+     "description": "4\" X KINKI BRD 2 WAY SCREWDRIVER",
+     "quantity": 2.0,
+     "unit_price": 23.32,
+     "amount": 46.64
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     3,
+     4,
+     5
+    ],
+    "document_number": [
+     10
+    ],
+    "date": [
+     10
+    ],
+    "currency": [
+     14,
+     18
+    ],
+    "subtotal": [
+     31
+    ],
+    "tax": [
+     23
+    ],
+    "total": [
+     25
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "line_items",
+     "message": "line items add up to 56.18, not to the subtotal/total",
+     "severity": "warning"
+    }
+   ],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 845,
+   "output_tokens": 604,
+   "llm_calls": 1,
+   "llm_seconds": 1.787,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 7.459,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.99
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "136": {
+  "fields": {
+   "vendor_name": "RESTORAN WAN SHENG",
+   "vendor_address": "No.2, Jalan Temenggung 19/9, Seksyen 9, Bandar Mahkota Cheras, 43200 Cheras, Selangor",
+   "document_number": "1053110",
+   "date": "2018-03-19",
+   "currency": "RM",
+   "subtotal": null,
+   "tax": null,
+   "total": 6.0,
+   "line_items": [
+    {
+     "description": "Milo (B)",
+     "quantity": 2.0,
+     "unit_price": 2.8,
+     "amount": 5.6
+    },
+    {
+     "description": "Take Away",
+     "quantity": 2.0,
+     "unit_price": 0.2,
+     "amount": 0.4
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     3,
+     4,
+     5
+    ],
+    "document_number": [
+     9
+    ],
+    "date": [
+     9
+    ],
+    "currency": [
+     20
+    ],
+    "subtotal": [
+     15
+    ],
+    "tax": [
+     16
+    ],
+    "total": [
+     17
+    ],
+    "line_items": [
+     10,
+     11,
+     12,
+     13
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 1733,
+   "output_tokens": 870,
+   "llm_calls": 2,
+   "llm_seconds": 2.932,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 16.148,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "147": {
+  "fields": {
+   "vendor_name": "SUSHI MENTAI - MAHKOTA CHERAS",
+   "vendor_address": "NO: 1~1&2 GROUND FLOOR, JLN TEMENGGUNG 13/9, 43200 CHERAS SELANGOR.",
+   "document_number": "V042~ 513777",
+   "date": "2018-03-31",
+   "currency": "RM",
+   "subtotal": 56.2,
+   "tax": 3.71,
+   "total": 65.53,
+   "line_items": [
+    {
+     "description": "Unagi Don",
+     "quantity": 1.0,
+     "unit_price": 19.8,
+     "amount": 19.8
+    },
+    {
+     "description": "Sushi Yellow",
+     "quantity": 4.0,
+     "unit_price": null,
+     "amount": null
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "document_number": [
+     9
+    ],
+    "date": [
+     10
+    ],
+    "currency": [
+     29
+    ],
+    "subtotal": [
+     22
+    ],
+    "tax": [
+     24
+    ],
+    "total": [
+     25
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "total",
+     "message": "subtotal 56.20 + tax 3.71 does not give the total 65.53 (and the subtotal is not the total either)",
+     "severity": "error"
+    }
+   ],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "unverified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 1998,
+   "output_tokens": 1114,
+   "llm_calls": 2,
+   "llm_seconds": 3.149,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 17.343,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.408
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.985
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "154": {
+  "fields": {
+   "vendor_name": "KHE ELECTRICAL TRADING",
+   "vendor_address": "33-G JALAN MAJU 3/1 TAMAN LEMBAH MAJU CHERAS, 56700 KL.",
+   "document_number": "CS00058953",
+   "date": null,
+   "currency": null,
+   "subtotal": 96.0,
+   "tax": 5.76,
+   "total": 101.75,
+   "line_items": [
+    {
+     "description": "W113",
+     "quantity": 2.0,
+     "unit_price": 48.0,
+     "amount": 101.76
+    },
+    {
+     "description": "105W\u00a0\u00a327 PLCE TUBE",
+     "quantity": null,
+     "unit_price": null,
+     "amount": null
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     3,
+     4,
+     5
+    ],
+    "document_number": [
+     12
+    ],
+    "date": [
+     12
+    ],
+    "subtotal": [
+     20
+    ],
+    "tax": [
+     22
+    ],
+    "total": [
+     24
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "missing",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 1959,
+   "output_tokens": 764,
+   "llm_calls": 2,
+   "llm_seconds": 2.24,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 17.576,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.981
+   },
+   "date": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "155": {
+  "fields": {
+   "vendor_name": "Alaf Restaurants Sdn Bhd",
+   "vendor_address": "Level 6, Bangunan TH, Damansara Uptown, No.3, Jalan 21/39, 47400 Petaling Jaya Selangor",
+   "document_number": "004881904569068",
+   "date": "2018-03-02",
+   "currency": null,
+   "subtotal": null,
+   "tax": 1.61,
+   "total": 28.5,
+   "line_items": [
+    {
+     "description": "McChicken",
+     "quantity": 1.0,
+     "unit_price": 11.7,
+     "amount": 11.7
+    },
+    {
+     "description": "Coke",
+     "quantity": 1.0,
+     "unit_price": null,
+     "amount": null
+    },
+    {
+     "description": "Fries",
+     "quantity": 1.0,
+     "unit_price": null,
+     "amount": null
+    },
+    {
+     "description": "6Nuggets",
+     "quantity": 1.0,
+     "unit_price": 7.5,
+     "amount": 7.5
+    },
+    {
+     "description": "Barbecue Sauce",
+     "quantity": 1.0,
+     "unit_price": null,
+     "amount": null
+    },
+    {
+     "description": "Ayam Goreng",
+     "quantity": null,
+     "unit_price": 0.9,
+     "amount": 0.9
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     6,
+     7,
+     8
+    ],
+    "document_number": [
+     14
+    ],
+    "date": [
+     15
+    ],
+    "tax": [
+     27
+    ],
+    "total": [
+     24
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "line_items",
+     "message": "line items add up to 20.10, not to the subtotal/total",
+     "severity": "warning"
+    }
+   ],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 760,
+   "output_tokens": 765,
+   "llm_calls": 1,
+   "llm_seconds": 1.819,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 1.82,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.857
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.977
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "168": {
+  "fields": {
+   "vendor_name": "KING\u2019S CONFECTIONERY",
+   "vendor_address": "NO.41, JALAN SERI BINTANG 2 TAMAN SRI BINTANG, 52100 KUALA LUMPUR.",
+   "document_number": "KSB80051978",
+   "date": "2018-03-11",
+   "currency": null,
+   "subtotal": null,
+   "tax": 1.42,
+   "total": 25.15,
+   "line_items": [
+    {
+     "description": "KAYA PUFF",
+     "quantity": 4.0,
+     "unit_price": 1.4,
+     "amount": 4.41
+    },
+    {
+     "description": "Slice Cak",
+     "quantity": 1.0,
+     "unit_price": 0.7,
+     "amount": 8.71
+    },
+    {
+     "description": "Cheese Le",
+     "quantity": 1.0,
+     "unit_price": 3.5,
+     "amount": 2.46
+    },
+    {
+     "description": "Cheese Ta",
+     "quantity": 1.0,
+     "unit_price": 3.4,
+     "amount": 9.41
+    },
+    {
+     "description": "D/R BUTTE",
+     "quantity": 1.0,
+     "unit_price": 4.2,
+     "amount": 4.21
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "document_number": [
+     8
+    ],
+    "date": [
+     8
+    ],
+    "tax": [
+     22
+    ],
+    "total": [
+     16
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "vendor_name",
+     "message": "'KING\u2019S CONFECTIONERY' was not found in the document text",
+     "severity": "error"
+    },
+    {
+     "field": "total",
+     "message": "25.15 differs from the amount on the TOTAL line (1.42)",
+     "severity": "error"
+    },
+    {
+     "field": "line_items",
+     "message": "line items add up to 29.20, not to the subtotal/total",
+     "severity": "warning"
+    }
+   ],
+   "status": {
+    "vendor_name": "unverified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "verified",
+    "total": "unverified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 2126,
+   "output_tokens": 1526,
+   "llm_calls": 2,
+   "llm_seconds": 4.124,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 23.392,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.864
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "172": {
+  "fields": {
+   "vendor_name": "MR. D.L. (KUCHAT) SON BHD",
+   "vendor_address": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+   "document_number": null,
+   "date": "2018-03-16",
+   "currency": "RM",
+   "subtotal": 50.28,
+   "tax": 3.02,
+   "total": 53.3,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     3,
+     4,
+     5
+    ],
+    "date": [
+     43
+    ],
+    "currency": [
+     35
+    ],
+    "subtotal": [
+     41
+    ],
+    "tax": [
+     41
+    ],
+    "total": [
+     35
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 1087,
+   "output_tokens": 323,
+   "llm_calls": 1,
+   "llm_seconds": 0.86,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 4.44,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.815
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "184": {
+  "fields": {
+   "vendor_name": "SLF CASH & CARRY",
+   "vendor_address": "NO. tnt TSJ2,THN SURANG JASA, FF JLN BT 3 SUBANG, 40000 SHAH ALAN. SEL?",
+   "document_number": "CS00241867",
+   "date": "2018-02-02",
+   "currency": null,
+   "subtotal": 45.28,
+   "tax": 2.72,
+   "total": 48.0,
+   "line_items": [
+    {
+     "description": "ROYAL BAKING POWDER",
+     "quantity": 4.0,
+     "unit_price": 11.32,
+     "amount": 45.28
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "document_number": [
+     7
+    ],
+    "date": [
+     7
+    ],
+    "subtotal": [
+     13
+    ],
+    "tax": [
+     25
+    ],
+    "total": [
+     17
+    ],
+    "description": [
+     11
+    ],
+    "quantity": [
+     10
+    ],
+    "unit_price": [
+     10
+    ],
+    "amount": [
+     10
+    ]
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "total",
+     "message": "the amount 48.00 does not appear in the document",
+     "severity": "error"
+    }
+   ],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "unverified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 1791,
+   "output_tokens": 1043,
+   "llm_calls": 2,
+   "llm_seconds": 3.003,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 10.664,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.883
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "185": {
+  "fields": {
+   "vendor_name": "SUPER SEVEN CASH & CARRY SDN",
+   "vendor_address": "FASARAYA BORUNG SUPER SEVEN NO. 1 Jalan Euro 1 Off dalan Batu Tiga Sungai Butoh Seksyen U3 Shah Alam, 40150",
+   "document_number": "195147",
+   "date": null,
+   "currency": "RM",
+   "subtotal": null,
+   "tax": null,
+   "total": null,
+   "line_items": [
+    {
+     "description": "BERAS BIRI-BIRI 1KG",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 53.56
+    },
+    {
+     "description": "BAWANG BESAR",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 8.5
+    },
+    {
+     "description": "CAPAS CILT 1KG",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 19.5
+    },
+    {
+     "description": "KART DAGING 1KG",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 17.2
+    },
+    {
+     "description": "CTLY BOH 3KG",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 67.9
+    },
+    {
+     "description": "UNKNOWN ITEM",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 7.9
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "document_number": [
+     13
+    ],
+    "date": [],
+    "currency": [
+     16
+    ],
+    "subtotal": [],
+    "tax": [],
+    "total": [],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "missing",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "missing"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 2567,
+   "output_tokens": 1507,
+   "llm_calls": 2,
+   "llm_seconds": 3.792,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 24.986,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.933
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.828
+   },
+   "date": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "192": {
+  "fields": {
+   "vendor_name": "MR. D.I.Y. (M) SDN BHD",
+   "vendor_address": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+   "document_number": null,
+   "date": null,
+   "currency": null,
+   "subtotal": null,
+   "tax": 2.2,
+   "total": 38.8,
+   "line_items": [
+    {
+     "description": "COPPER BASIN PILLAR TAP B",
+     "quantity": 1.0,
+     "unit_price": 29.9,
+     "amount": 29.9
+    },
+    {
+     "description": "PADLOCK ST-P6140 40MM",
+     "quantity": 1.0,
+     "unit_price": 8.98,
+     "amount": 8.9
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     3,
+     4,
+     5
+    ],
+    "tax": [
+     20
+    ],
+    "total": [
+     16
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "missing",
+    "subtotal": "missing",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 1907,
+   "output_tokens": 1081,
+   "llm_calls": 2,
+   "llm_seconds": 3.331,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 12.921,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "210": {
+  "fields": {
+   "vendor_name": "KAISON FURNISHING SDN BHD",
+   "vendor_address": "L4-17 (B), Level 4, UP2-01, Melawati Mall, 355, Jalan Bandar Melawati Pusat Bandar Melawati, 53100 Kuala Lumpur.",
+   "document_number": "OQ0OMLW-P3000024348",
+   "date": "2018-01-29",
+   "currency": "RM",
+   "subtotal": 7395.09,
+   "tax": 443.71,
+   "total": 7838.8,
+   "line_items": [
+    {
+     "description": "FLOWER BUNCH - ROSE",
+     "quantity": 122.0,
+     "unit_price": 18.9,
+     "amount": 2305.8
+    },
+    {
+     "description": "FLOWER BUNCH - CRYST",
+     "quantity": 240.0,
+     "unit_price": 13.9,
+     "amount": 3336.0
+    },
+    {
+     "description": "FLOWER BUNCH - 7H{",
+     "quantity": 130.0,
+     "unit_price": 16.9,
+     "amount": 2197.0
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "document_number": [
+     9
+    ],
+    "date": [
+     11
+    ],
+    "currency": [
+     21
+    ],
+    "subtotal": [
+     25
+    ],
+    "tax": [
+     25
+    ],
+    "total": [
+     25
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 813,
+   "output_tokens": 609,
+   "llm_calls": 1,
+   "llm_seconds": 2.204,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 7.794,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.996
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "219": {
+  "fields": {
+   "vendor_name": "PRINT EXPERT SDN BHD",
+   "vendor_address": "NO 18, 20, 22, JALAN BUNGA TANJONG 2/18, 40000 SHAH ALAM, SELANGOR",
+   "document_number": "000046284",
+   "date": null,
+   "currency": null,
+   "subtotal": 94.34,
+   "tax": 5.66,
+   "total": 100.0,
+   "line_items": [
+    {
+     "description": "FOAMBOARD91X46CM",
+     "quantity": 3.0,
+     "unit_price": null,
+     "amount": null
+    },
+    {
+     "description": "DESIGN",
+     "quantity": 2.0,
+     "unit_price": null,
+     "amount": null
+    },
+    {
+     "description": "ROLLUP BUNTING",
+     "quantity": 2.0,
+     "unit_price": null,
+     "amount": null
+    },
+    {
+     "description": "DESIGN",
+     "quantity": 1.0,
+     "unit_price": null,
+     "amount": null
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     2
+    ],
+    "vendor_address": [
+     4,
+     5
+    ],
+    "document_number": [
+     9
+    ],
+    "subtotal": [
+     22
+    ],
+    "tax": [
+     24
+    ],
+    "total": [
+     26
+    ],
+    "line_items": [
+     14,
+     15,
+     16,
+     17
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "missing",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 1983,
+   "output_tokens": 969,
+   "llm_calls": 2,
+   "llm_seconds": 3.221,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 12.745,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.985
+   },
+   "date": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "226": {
+  "fields": {
+   "vendor_name": "TONYMOLY VIVA CITY",
+   "vendor_address": "UNIT L1-044B, VIVACITY MEGAMALL., JALAN HAN ALWI 93350 KUCHING, SARAWAK",
+   "document_number": "1807949",
+   "date": "2018-03-29",
+   "currency": "RM",
+   "subtotal": null,
+   "tax": null,
+   "total": null,
+   "line_items": [
+    {
+     "description": "EGG PORE BLACKHEAD STEAM BALM ZEAC [SR]",
+     "quantity": 1.0,
+     "unit_price": 55.9,
+     "amount": 55.9
+    },
+    {
+     "description": "GG PORE TIGHTENING COOLING PA30g [SR]",
+     "quantity": 1.0,
+     "unit_price": 55.9,
+     "amount": 55.9
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "document_number": [
+     8
+    ],
+    "date": [
+     9
+    ],
+    "currency": [
+     28
+    ],
+    "total": [],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "missing"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 2014,
+   "output_tokens": 872,
+   "llm_calls": 2,
+   "llm_seconds": 2.505,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 19.697,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.972
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "228": {
+  "fields": {
+   "vendor_name": "TONYMOLY VIVA CITY",
+   "vendor_address": "UNIT L1-044B, VIVACITY MEGAMALL, JALAN WAN ALHI, 93350 KUCHING, SARAWAK",
+   "document_number": "8807946",
+   "date": "2018-03-29",
+   "currency": "RM",
+   "subtotal": null,
+   "tax": null,
+   "total": null,
+   "line_items": [
+    {
+     "description": "WUNDER CHEESE FIRMING CREAM EAC [SR]",
+     "quantity": 1.0,
+     "unit_price": 69.9,
+     "amount": 69.9
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     0
+    ],
+    "vendor_address": [
+     2,
+     3,
+     4
+    ],
+    "document_number": [
+     8
+    ],
+    "date": [
+     9
+    ],
+    "currency": [
+     24
+    ],
+    "line_items": [
+     13,
+     14
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "missing"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 767,
+   "output_tokens": 367,
+   "llm_calls": 1,
+   "llm_seconds": 0.886,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 4.525,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.986
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "246": {
+  "fields": {
+   "vendor_name": null,
+   "vendor_address": "LOT NO. 623, GIANT KELANA JAYA : LOT PT244, JLN PERBANDARAN $56/4 PUSAT BANDAR KELANA JAYA, PETALING",
+   "document_number": "GK330785499",
+   "date": "2017-02-02",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": null,
+   "line_items": [],
+   "evidence": {
+    "vendor_address": [
+     1,
+     2,
+     3
+    ],
+    "document_number": [
+     7
+    ],
+    "date": [
+     7
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "missing",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "missing"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 1506,
+   "output_tokens": 702,
+   "llm_calls": 2,
+   "llm_seconds": 1.873,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 10.072,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.96
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "249": {
+  "fields": {
+   "vendor_name": null,
+   "vendor_address": null,
+   "document_number": null,
+   "date": null,
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": null,
+   "line_items": [],
+   "evidence": {}
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "missing",
+    "vendor_address": "missing",
+    "document_number": "missing",
+    "date": "missing",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "missing"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 488,
+   "output_tokens": 75,
+   "llm_calls": 1,
+   "llm_seconds": 0.306,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 2.903,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "date": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "254": {
+  "fields": {
+   "vendor_name": "BEMED SP SDN. BHD.",
+   "vendor_address": "No.49, Jalan OinarG U3/G, Subang Perdana, 40150 Shan Alam, Selangor",
+   "document_number": "83679570476",
+   "date": "2017-04-15",
+   "currency": "MYR",
+   "subtotal": 635.0,
+   "tax": 36.48,
+   "total": 635.0,
+   "line_items": [
+    {
+     "description": "PRISTIN OMEGA-3 FISH OIL 2K150'S(MIP)",
+     "quantity": 1.0,
+     "unit_price": 300.0,
+     "amount": 300.0
+    },
+    {
+     "description": "ALPHA LIPID LIFE LINE 450MG 4506",
+     "quantity": 2.0,
+     "unit_price": 105.0,
+     "amount": 330.0
+    },
+    {
+     "description": "80-(DERMAPRO OINT) 16G",
+     "quantity": 4.0,
+     "unit_price": null,
+     "amount": null
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     2
+    ],
+    "vendor_address": [
+     3,
+     4,
+     5
+    ],
+    "document_number": [
+     9
+    ],
+    "date": [
+     9
+    ],
+    "currency": [
+     25
+    ],
+    "subtotal": [
+     19
+    ],
+    "tax": [
+     25
+    ],
+    "total": [
+     21
+    ],
+    "line_items": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "line_items",
+     "message": "line items add up to 630.00, not to the subtotal/total",
+     "severity": "warning"
+    }
+   ],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 826,
+   "output_tokens": 652,
+   "llm_calls": 1,
+   "llm_seconds": 1.604,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 5.204,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.944
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.935
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "276": {
+  "fields": {
+   "vendor_name": null,
+   "vendor_address": "LOT P.T, 28 ii, zen ANSSA, TAMAN BER 1150 KLANG",
+   "document_number": "O1:57P#",
+   "date": null,
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": null,
+   "line_items": [
+    {
+     "description": "COKE ZERO",
+     "quantity": null,
+     "unit_price": 2.5,
+     "amount": null
+    },
+    {
+     "description": "HELANG MINYS",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 24.4
+    },
+    {
+     "description": "CINTAN HI PEI",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 3.45
+    },
+    {
+     "description": "MAGGI HOT C",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 425.0
+    },
+    {
+     "description": "MEE JOH",
+     "quantity": null,
+     "unit_price": 3.5,
+     "amount": null
+    },
+    {
+     "description": "UNKNOWN ITEM",
+     "quantity": 2.0,
+     "unit_price": 1.75,
+     "amount": null
+    }
+   ],
+   "evidence": {
+    "vendor_address": [
+     4,
+     5,
+     6
+    ],
+    "document_number": [
+     10
+    ],
+    "line_items": [
+     12,
+     13,
+     14,
+     17,
+     18,
+     19
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "missing",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "missing",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "missing"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 1687,
+   "output_tokens": 1045,
+   "llm_calls": 2,
+   "llm_seconds": 3.181,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 17.52,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.615
+   },
+   "date": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "291": {
+  "fields": {
+   "vendor_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "vendor_address": "12, Jalan Tampoi 7/4,Kawasan Perindustrian Tampoi,81200 Johor Bahru, Johor",
+   "document_number": "OR18041802170465",
+   "date": "2018-04-18",
+   "currency": null,
+   "subtotal": null,
+   "tax": 0.4,
+   "total": 7.6,
+   "line_items": [
+    {
+     "description": "SR 100100000031- 3 Vege",
+     "quantity": 1.0,
+     "unit_price": 4.4,
+     "amount": 4.4
+    },
+    {
+     "description": "SR 100100000064-Add Vegetable",
+     "quantity": 1.0,
+     "unit_price": 0.6,
+     "amount": 0.6
+    },
+    {
+     "description": "SR 100100000065-Add Meats",
+     "quantity": 1.0,
+     "unit_price": 0.9,
+     "amount": 0.9
+    },
+    {
+     "description": "SR 100100000015- Vegetable",
+     "quantity": 1.0,
+     "unit_price": 1.1,
+     "amount": 1.1
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     4,
+     5
+    ],
+    "document_number": [
+     7
+    ],
+    "date": [
+     2
+    ],
+    "tax": [
+     18
+    ],
+    "total": [
+     17
+    ],
+    "line_items": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "line_items",
+     "message": "line items add up to 7.00, not to the subtotal/total",
+     "severity": "warning"
+    }
+   ],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 784,
+   "output_tokens": 698,
+   "llm_calls": 1,
+   "llm_seconds": 1.836,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 4.444,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.993
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "294": {
+  "fields": {
+   "vendor_name": "PASAR MINI JIN SENG",
+   "vendor_address": "379, JALAN PERMAS SATU, BANDAR BARU PERMAS JAYA 81/50 PLENTONG, JOHOR.",
+   "document_number": null,
+   "date": "2018-04-19",
+   "currency": null,
+   "subtotal": null,
+   "tax": 0.38,
+   "total": null,
+   "line_items": [
+    {
+     "description": "SEAFOOD",
+     "quantity": 1.0,
+     "unit_price": null,
+     "amount": 23.4
+    },
+    {
+     "description": "KENKO BEBOLA IKAN 200G",
+     "quantity": 1.0,
+     "unit_price": null,
+     "amount": 2.4
+    },
+    {
+     "description": "SILKEN TOFU 300G",
+     "quantity": 1.0,
+     "unit_price": null,
+     "amount": 1.1
+    },
+    {
+     "description": "VEGETABLES",
+     "quantity": 1.0,
+     "unit_price": null,
+     "amount": 1.8
+    },
+    {
+     "description": "VEGETABLES",
+     "quantity": 1.0,
+     "unit_price": null,
+     "amount": 5.5
+    },
+    {
+     "description": "VEGETABLES",
+     "quantity": 1.0,
+     "unit_price": null,
+     "amount": 1.3
+    },
+    {
+     "description": "VEGETABLES",
+     "quantity": 1.0,
+     "unit_price": null,
+     "amount": 2.2
+    },
+    {
+     "description": "MAS GOOD MELAKA NOODLES",
+     "quantity": 1.0,
+     "unit_price": null,
+     "amount": 3.2
+    },
+    {
+     "description": "VEGETABLES",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 4.0
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     2
+    ],
+    "vendor_address": [
+     3,
+     4,
+     5
+    ],
+    "date": [
+     24
+    ],
+    "tax": [
+     21
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "missing",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "verified",
+    "total": "missing"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 2384,
+   "output_tokens": 1299,
+   "llm_calls": 2,
+   "llm_seconds": 3.554,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 24.597,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.986
+   },
+   "date": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "296": {
+  "fields": {
+   "vendor_name": "DOMINO'S PIZZA",
+   "vendor_address": "No.12, Jalan Permas Jaya 10, Bandar Baru Permas Jaya, 81750 Masai Johor",
+   "document_number": "001694261248",
+   "date": "2018-04-17",
+   "currency": null,
+   "subtotal": 25.6,
+   "tax": 0.22,
+   "total": 3.9,
+   "line_items": [
+    {
+     "description": "6\"HT (TE) FPP-~FREI",
+     "quantity": 1.0,
+     "unit_price": 12.8,
+     "amount": 12.8
+    },
+    {
+     "description": "6\"HT (BP) WIUELA-I",
+     "quantity": 1.0,
+     "unit_price": 12.8,
+     "amount": 12.8
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     4,
+     5,
+     6
+    ],
+    "document_number": [
+     2
+    ],
+    "date": [
+     8
+    ],
+    "subtotal": [
+     16
+    ],
+    "tax": [
+     21
+    ],
+    "total": [
+     18
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "total",
+     "message": "subtotal 25.60 + tax 0.22 does not give the total 3.90 (and the subtotal is not the total either)",
+     "severity": "error"
+    },
+    {
+     "field": "total",
+     "message": "total 3.90 is smaller than a line item (12.80)",
+     "severity": "error"
+    }
+   ],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "unverified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 2135,
+   "output_tokens": 841,
+   "llm_calls": 2,
+   "llm_seconds": 2.378,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 12.67,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "306": {
+  "fields": {
+   "vendor_name": "THE TOAST F&B SDN BHD (965752-T)",
+   "vendor_address": "LOT 2110&2111 JALAN PERMAS UTARA BANDAR BARU PERMAS 81760 JOHOR BAHRU JOHOR",
+   "document_number": "PS8418042783",
+   "date": "2018-04-08",
+   "currency": null,
+   "subtotal": 18.9,
+   "tax": 1.07,
+   "total": 18.9,
+   "line_items": [
+    {
+     "description": "TEH (ICE)",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 10.0
+    },
+    {
+     "description": "BUTTER KAYA",
+     "quantity": null,
+     "unit_price": null,
+     "amount": 2.5
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     2
+    ],
+    "vendor_address": [
+     3,
+     4,
+     5
+    ],
+    "document_number": [
+     9
+    ],
+    "date": [
+     9
+    ],
+    "subtotal": [
+     23
+    ],
+    "tax": [
+     29
+    ],
+    "total": [
+     26
+    ],
+    "line_items": [
+     14,
+     15,
+     17,
+     18,
+     19
+    ]
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "line_items",
+     "message": "line items add up to 12.50, not to the subtotal/total",
+     "severity": "warning"
+    }
+   ],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 798,
+   "output_tokens": 570,
+   "llm_calls": 1,
+   "llm_seconds": 1.423,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 3.064,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.792
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.987
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ },
+ "307": {
+  "fields": {
+   "vendor_name": "AEON CO. (M) BHD (126926-H)",
+   "vendor_address": "3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",
+   "document_number": "2018042010090010411",
+   "date": "2018-04-20",
+   "currency": null,
+   "subtotal": null,
+   "tax": null,
+   "total": null,
+   "line_items": [
+    {
+     "description": "CISSY CRACKER",
+     "quantity": 1.0,
+     "unit_price": null,
+     "amount": null
+    },
+    {
+     "description": "NIVEA SUN LOTTI",
+     "quantity": 1.0,
+     "unit_price": null,
+     "amount": null
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     3
+    ],
+    "vendor_address": [
+     4,
+     5,
+     6
+    ],
+    "document_number": [
+     21
+    ],
+    "date": [
+     25
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "missing",
+    "total": "missing"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 1984,
+   "output_tokens": 877,
+   "llm_calls": 2,
+   "llm_seconds": 2.726,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 14.985,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.744
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "315": {
+  "fields": {
+   "vendor_name": "BERRY\u2019S CARE HOUSE",
+   "vendor_address": "No.1, Jin Puteri 1/6, Bandar Puteri, 47100 Puchong, Selangor",
+   "document_number": "14551/158255S",
+   "date": "2018-04-18",
+   "currency": "MYR",
+   "subtotal": null,
+   "tax": 0.64,
+   "total": 1.25,
+   "line_items": [
+    {
+     "description": "RAISIN ALMOND BREAD",
+     "quantity": 1.0,
+     "unit_price": 4.55,
+     "amount": 4.55
+    },
+    {
+     "description": "CHEESE ROLL (4)",
+     "quantity": 1.0,
+     "unit_price": 3.9,
+     "amount": 3.9
+    },
+    {
+     "description": "BUTTER ROLL (4)",
+     "quantity": 1.0,
+     "unit_price": 2.8,
+     "amount": 2.8
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "document_number": [
+     28
+    ],
+    "date": [
+     9
+    ],
+    "currency": [
+     21
+    ],
+    "tax": [
+     27
+    ],
+    "total": [
+     18
+    ],
+    "line_items": []
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "total",
+     "message": "total 1.25 is smaller than a line item (4.55)",
+     "severity": "error"
+    },
+    {
+     "field": "line_items",
+     "message": "line items add up to 11.25, not to the subtotal/total",
+     "severity": "warning"
+    }
+   ],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 2041,
+   "output_tokens": 1047,
+   "llm_calls": 2,
+   "llm_seconds": 3.481,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 16.736,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.889
+   },
+   "address": {
+    "exact": false,
+    "soft": 0.983
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "317": {
+  "fields": {
+   "vendor_name": "WESTERN EASTERN",
+   "vendor_address": "42-46, JLN SULTAN AZLAN SHAH 51200 KUALA LUMPUR",
+   "document_number": "210038-k",
+   "date": "2018-04-16",
+   "currency": "RM",
+   "subtotal": null,
+   "tax": 4.72,
+   "total": null,
+   "line_items": [],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     5,
+     6
+    ],
+    "document_number": [
+     3
+    ],
+    "date": [
+     9
+    ],
+    "currency": [
+     14,
+     16
+    ],
+    "tax": [
+     14
+    ]
+   }
+  },
+  "validation": {
+   "issues": [
+    {
+     "field": "tax",
+     "message": "the amount 4.72 does not appear in the document",
+     "severity": "error"
+    }
+   ],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "verified",
+    "subtotal": "missing",
+    "tax": "unverified",
+    "total": "missing"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 1529,
+   "output_tokens": 634,
+   "llm_calls": 2,
+   "llm_seconds": 1.912,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 8.515,
+  "repaired": true,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.6
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "total": {
+    "exact": false,
+    "soft": 0.0
+   }
+  }
+ },
+ "321": {
+  "fields": {
+   "vendor_name": "FamilyMart",
+   "vendor_address": "16A, Jalan Astaka U8/83, Bukit Jelutong 40150 Shah Alan, Selangor D.E.",
+   "document_number": "#0020 The Sunnit USJ",
+   "date": null,
+   "currency": "S$",
+   "subtotal": 3.49,
+   "tax": 0.21,
+   "total": 3.7,
+   "line_items": [
+    {
+     "description": "Spritzer H/Vater",
+     "quantity": null,
+     "unit_price": 1.51,
+     "amount": 3.7
+    }
+   ],
+   "evidence": {
+    "vendor_name": [
+     1
+    ],
+    "vendor_address": [
+     3,
+     4
+    ],
+    "document_number": [
+     6
+    ],
+    "currency": [
+     18
+    ],
+    "subtotal": [
+     18
+    ],
+    "tax": [
+     18
+    ],
+    "total": [
+     13
+    ],
+    "line_items": [
+     12
+    ]
+   }
+  },
+  "validation": {
+   "issues": [],
+   "status": {
+    "vendor_name": "verified",
+    "vendor_address": "verified",
+    "document_number": "verified",
+    "date": "missing",
+    "subtotal": "verified",
+    "tax": "verified",
+    "total": "verified"
+   }
+  },
+  "mode": "llm+validate",
+  "usage": {
+   "input_tokens": 702,
+   "output_tokens": 375,
+   "llm_calls": 1,
+   "llm_seconds": 0.987,
+   "models": [
+    "openai/gpt-oss-120b"
+   ]
+  },
+  "seconds": 3.659,
+  "repaired": false,
+  "score": {
+   "company": {
+    "exact": false,
+    "soft": 0.162
+   },
+   "address": {
+    "exact": true,
+    "soft": 1.0
+   },
+   "date": {
+    "exact": false,
+    "soft": 0.0
+   },
+   "total": {
+    "exact": true,
+    "soft": 1.0
+   }
+  }
+ }
+}

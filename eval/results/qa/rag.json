@@ -1,0 +1,678 @@
+{
+ "q01": {
+  "answer": "ANSWER: 18.90",
+  "mode": "rag",
+  "docs": [
+   "306",
+   "083",
+   "363",
+   "358"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1629,
+   "output_tokens": 35,
+   "llm_calls": 1,
+   "llm_seconds": 0.512,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 7.478,
+  "question": "What was the total on the receipt from The Toast F&B Sdn Bhd?",
+  "type": "lookup",
+  "gold": 18.9,
+  "final": "18.90",
+  "correct": true
+ },
+ "q02": {
+  "answer": "ANSWER: The documents provided do not contain a receipt from De Luxe Circle Fresh Mart Sdn Bhd.",
+  "mode": "rag",
+  "docs": [
+   "083",
+   "363",
+   "348",
+   "374"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1754,
+   "output_tokens": 38,
+   "llm_calls": 1,
+   "llm_seconds": 0.716,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 12.394,
+  "question": "What was the total on the receipt from De Luxe Circle Fresh Mart Sdn Bhd?",
+  "type": "lookup",
+  "gold": 12.0,
+  "final": "The documents provided do not contain a receipt from De Luxe Circle Fresh Mart Sdn Bhd.",
+  "correct": false
+ },
+ "q03": {
+  "answer": "ANSWER: 1.25",
+  "mode": "rag",
+  "docs": [
+   "315",
+   "083",
+   "355",
+   "381"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1852,
+   "output_tokens": 59,
+   "llm_calls": 1,
+   "llm_seconds": 1.074,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 12.743,
+  "question": "What was the total on the receipt from Berry'S Cake House?",
+  "type": "lookup",
+  "gold": 11.25,
+  "final": "1.25",
+  "correct": false
+ },
+ "q04": {
+  "answer": "ANSWER: 18.80",
+  "mode": "rag",
+  "docs": [
+   "083",
+   "363",
+   "348",
+   "381"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1960,
+   "output_tokens": 30,
+   "llm_calls": 1,
+   "llm_seconds": 0.546,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 11.239,
+  "question": "What was the total on the receipt from Gh Distributor & Marketing Sdn Bhd?",
+  "type": "lookup",
+  "gold": 85.2,
+  "final": "18.80",
+  "correct": false
+ },
+ "q05": {
+  "answer": "ANSWER: 112.90",
+  "mode": "rag",
+  "docs": [
+   "381",
+   "083",
+   "363",
+   "348"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1961,
+   "output_tokens": 124,
+   "llm_calls": 1,
+   "llm_seconds": 1.106,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 13.778,
+  "question": "What was the total on the receipt from Cosway (M) Sdn Bhd?",
+  "type": "lookup",
+  "gold": 111.9,
+  "final": "112.90",
+  "correct": false
+ },
+ "q06": {
+  "answer": "ANSWER: The documents provided do not contain a receipt from \u201cThe Marco Polo Kitch Bukit Indah.\u201d",
+  "mode": "rag",
+  "docs": [
+   "321",
+   "083",
+   "381",
+   "355"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1752,
+   "output_tokens": 36,
+   "llm_calls": 1,
+   "llm_seconds": 1.183,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 12.868,
+  "question": "What was the total on the receipt from The Marco Polo Kitch Bukit Indah?",
+  "type": "lookup",
+  "gold": 15.15,
+  "final": "The documents provided do not contain a receipt from \u201cThe Marco Polo Kitch Bukit Indah.\u201d",
+  "correct": false
+ },
+ "q07": {
+  "answer": "ANSWER: 2020-03-20",
+  "mode": "rag",
+  "docs": [
+   "074",
+   "083",
+   "381",
+   "355"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1763,
+   "output_tokens": 70,
+   "llm_calls": 1,
+   "llm_seconds": 0.544,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 9.225,
+  "question": "On what date was the receipt from Gl Handicraft & Tail Oring issued?",
+  "type": "lookup",
+  "gold": "2018-03-20",
+  "final": "2020-03-20",
+  "correct": false
+ },
+ "q08": {
+  "answer": "ANSWER: 2018-03-14",
+  "mode": "rag",
+  "docs": [
+   "066",
+   "083",
+   "381",
+   "363"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1879,
+   "output_tokens": 43,
+   "llm_calls": 1,
+   "llm_seconds": 0.392,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 13.065,
+  "question": "On what date was the receipt from Pasaraya Borong Pintar Sdn Bhd issued?",
+  "type": "lookup",
+  "gold": "2018-03-14",
+  "final": "2018-03-14",
+  "correct": true
+ },
+ "q09": {
+  "answer": "ANSWER: 2016-06-02",
+  "mode": "rag",
+  "docs": [
+   "381",
+   "083",
+   "363",
+   "061"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1922,
+   "output_tokens": 69,
+   "llm_calls": 1,
+   "llm_seconds": 0.65,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 13.322,
+  "question": "On what date was the receipt from Cosway (M) Sdn Bhd issued?",
+  "type": "lookup",
+  "gold": "2016-12-06",
+  "final": "2016-06-02",
+  "correct": false
+ },
+ "q10": {
+  "answer": "ANSWER: 2018-04-16",
+  "mode": "rag",
+  "docs": [
+   "317",
+   "083",
+   "381",
+   "363"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1731,
+   "output_tokens": 53,
+   "llm_calls": 1,
+   "llm_seconds": 0.64,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 11.324,
+  "question": "On what date was the receipt from Western Eastern St Tionery Sdn. Bhd issued?",
+  "type": "lookup",
+  "gold": "2018-04-16",
+  "final": "2018-04-16",
+  "correct": true
+ },
+ "q11": {
+  "answer": "ANSWER: 1",
+  "mode": "rag",
+  "docs": [
+   "147",
+   "219",
+   "381",
+   "061"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1804,
+   "output_tokens": 32,
+   "llm_calls": 1,
+   "llm_seconds": 0.623,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 11.473,
+  "question": "How many receipts do I have from Mizu Mentai Sdn. Bhd.?",
+  "type": "aggregate",
+  "gold": 2,
+  "final": "1",
+  "correct": false
+ },
+ "q12": {
+  "answer": "ANSWER: 65.53",
+  "mode": "rag",
+  "docs": [
+   "147",
+   "296",
+   "315",
+   "381"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1811,
+   "output_tokens": 36,
+   "llm_calls": 1,
+   "llm_seconds": 0.732,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 12.485,
+  "question": "How much did I spend in total at Mizu Mentai Sdn. Bhd. across all receipts?",
+  "type": "aggregate",
+  "gold": 133.55,
+  "final": "65.53",
+  "correct": false
+ },
+ "q13": {
+  "answer": "ANSWER: 3",
+  "mode": "rag",
+  "docs": [
+   "099",
+   "120",
+   "126",
+   "219"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1390,
+   "output_tokens": 31,
+   "llm_calls": 1,
+   "llm_seconds": 0.619,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 8.299,
+  "question": "How many receipts do I have from Syarikat Perniagaan Gin Kee?",
+  "type": "aggregate",
+  "gold": 3,
+  "final": "3",
+  "correct": true
+ },
+ "q14": {
+  "answer": "ANSWER: 115.01",
+  "mode": "rag",
+  "docs": [
+   "099",
+   "120",
+   "126",
+   "296"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1446,
+   "output_tokens": 86,
+   "llm_calls": 1,
+   "llm_seconds": 0.748,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 9.497,
+  "question": "How much did I spend in total at Syarikat Perniagaan Gin Kee across all receipts?",
+  "type": "aggregate",
+  "gold": 115.01,
+  "final": "115.01",
+  "correct": true
+ },
+ "q15": {
+  "answer": "ANSWER: I don't have enough information to determine that.",
+  "mode": "rag",
+  "docs": [
+   "219",
+   "059",
+   "254",
+   "381"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1564,
+   "output_tokens": 48,
+   "llm_calls": 1,
+   "llm_seconds": 0.538,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 9.37,
+  "question": "How many receipts do I have from Aik Huat Hardware Enterprise (Setia Alam) Sdn Bhd?",
+  "type": "aggregate",
+  "gold": 2,
+  "final": "I don't have enough information to determine that.",
+  "correct": false
+ },
+ "q16": {
+  "answer": "I cannot find any receipts for Aik Huat Hardware Enterprise (Setia Alam) Sdn Bhd in the documents provided.  \nANSWER: <not found>",
+  "mode": "rag",
+  "docs": [
+   "296",
+   "059",
+   "219",
+   "370"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1469,
+   "output_tokens": 50,
+   "llm_calls": 1,
+   "llm_seconds": 0.395,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 10.076,
+  "question": "How much did I spend in total at Aik Huat Hardware Enterprise (Setia Alam) Sdn Bhd across all receipts?",
+  "type": "aggregate",
+  "gold": 30.0,
+  "final": "<not found>",
+  "correct": false
+ },
+ "q17": {
+  "answer": "ANSWER: 1",
+  "mode": "rag",
+  "docs": [
+   "136",
+   "219",
+   "381",
+   "228"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1604,
+   "output_tokens": 38,
+   "llm_calls": 1,
+   "llm_seconds": 0.8,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 10.466,
+  "question": "How many receipts do I have from Restoran Wan Sheng?",
+  "type": "aggregate",
+  "gold": 4,
+  "final": "1",
+  "correct": false
+ },
+ "q18": {
+  "answer": "ANSWER: 6.00",
+  "mode": "rag",
+  "docs": [
+   "136",
+   "296",
+   "315",
+   "228"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1350,
+   "output_tokens": 44,
+   "llm_calls": 1,
+   "llm_seconds": 0.771,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 8.547,
+  "question": "How much did I spend in total at Restoran Wan Sheng across all receipts?",
+  "type": "aggregate",
+  "gold": 39.8,
+  "final": "6.00",
+  "correct": false
+ },
+ "q20": {
+  "answer": "ANSWER: None",
+  "mode": "rag",
+  "docs": [
+   "083",
+   "040",
+   "355",
+   "315"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1431,
+   "output_tokens": 42,
+   "llm_calls": 1,
+   "llm_seconds": 0.96,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 6.788,
+  "question": "What is the sum of all receipt totals dated in month 02/2018 (MM/YYYY)?",
+  "type": "aggregate",
+  "gold": 839.26,
+  "final": "None",
+  "correct": false
+ },
+ "q21": {
+  "answer": "ANSWER: 2",
+  "mode": "rag",
+  "docs": [
+   "040",
+   "071",
+   "120",
+   "023"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1282,
+   "output_tokens": 75,
+   "llm_calls": 1,
+   "llm_seconds": 0.471,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 5.319,
+  "question": "How many receipts are dated in month 01/2018 (MM/YYYY)?",
+  "type": "aggregate",
+  "gold": 5,
+  "final": "2",
+  "correct": false
+ },
+ "q22": {
+  "answer": "ANSWER: Not enough information to determine the sum.",
+  "mode": "rag",
+  "docs": [
+   "083",
+   "355",
+   "315",
+   "348"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1638,
+   "output_tokens": 96,
+   "llm_calls": 1,
+   "llm_seconds": 0.568,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 10.317,
+  "question": "What is the sum of all receipt totals dated in month 01/2018 (MM/YYYY)?",
+  "type": "aggregate",
+  "gold": 8004.16,
+  "final": "Not enough information to determine the sum.",
+  "correct": false
+ },
+ "q23": {
+  "answer": "ANSWER: 2",
+  "mode": "rag",
+  "docs": [
+   "306",
+   "040",
+   "294",
+   "071"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1370,
+   "output_tokens": 113,
+   "llm_calls": 1,
+   "llm_seconds": 0.7,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 9.558,
+  "question": "How many receipts are dated in month 04/2018 (MM/YYYY)?",
+  "type": "aggregate",
+  "gold": 11,
+  "final": "2",
+  "correct": false
+ },
+ "q24": {
+  "answer": "[doc:306] 18.90  \n[doc:315] 20.00  \nSum: 38.90  \nANSWER: 38.90",
+  "mode": "rag",
+  "docs": [
+   "083",
+   "315",
+   "306",
+   "355"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1520,
+   "output_tokens": 128,
+   "llm_calls": 1,
+   "llm_seconds": 0.619,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 11.417,
+  "question": "What is the sum of all receipt totals dated in month 04/2018 (MM/YYYY)?",
+  "type": "aggregate",
+  "gold": 260.3,
+  "final": "38.90",
+  "correct": false
+ },
+ "q25": {
+  "answer": "ANSWER: 129.30",
+  "mode": "rag",
+  "docs": [
+   "315",
+   "083",
+   "061",
+   "296"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1570,
+   "output_tokens": 99,
+   "llm_calls": 1,
+   "llm_seconds": 0.719,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 7.498,
+  "question": "What is the highest receipt total across all my receipts?",
+  "type": "aggregate",
+  "gold": 7838.8,
+  "final": "129.30",
+  "correct": false
+ },
+ "q26": {
+  "answer": "ANSWER: 1",
+  "mode": "rag",
+  "docs": [
+   "219",
+   "071",
+   "061",
+   "331"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1610,
+   "output_tokens": 87,
+   "llm_calls": 1,
+   "llm_seconds": 0.634,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 11.303,
+  "question": "How many receipts have a total above 100?",
+  "type": "aggregate",
+  "gold": 16,
+  "final": "1",
+  "correct": false
+ },
+ "q27": {
+  "answer": "ANSWER: 2",
+  "mode": "rag",
+  "docs": [
+   "083",
+   "381",
+   "071",
+   "023"
+  ],
+  "steps": 1,
+  "usage": {
+   "input_tokens": 1778,
+   "output_tokens": 50,
+   "llm_calls": 1,
+   "llm_seconds": 1.027,
+   "models": [
+    "openai/gpt-oss-20b"
+   ]
+  },
+  "seconds": 11.795,
+  "question": "How many receipts are from the year 2018?",
+  "type": "aggregate",
+  "gold": 74,
+  "final": "2",
+  "correct": false
+ }
+}
